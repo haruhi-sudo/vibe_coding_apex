@@ -1,0 +1,235 @@
+{
+  "persona": "A maternal health advocate focused on raising awareness about postpartum complications.",
+  "persona_context": {
+    "role": "Maternal Health Program Manager",
+    "industry": "Healthcare Nonprofit",
+    "company": "Maternal Wellness Alliance",
+    "current_project": "Launching the 'Know the Signs' postpartum complication awareness campaign to educate new mothers and healthcare providers across the state.",
+    "phase": "Planning and stakeholder alignment",
+    "key_stakeholders": [
+      {
+        "name": "Dr. Sarah Chen",
+        "role": "Medical Director",
+        "email": "s.chen@maternalwellness.org"
+      },
+      {
+        "name": "Michael Torres",
+        "role": "Communications Director",
+        "email": "m.torres@maternalwellness.org"
+      },
+      {
+        "name": "Jennifer Walsh",
+        "role": "Community Outreach Lead",
+        "email": "j.walsh@maternalwellness.org"
+      },
+      {
+        "name": "Dr. Amara Okonkwo",
+        "role": "OB-GYN Partner, Riverside Medical Center",
+        "email": "a.okonkwo@riversidemedical.org"
+      },
+      {
+        "name": "Rebecca Stein",
+        "role": "Grants Manager",
+        "email": "r.stein@maternalwellness.org"
+      }
+    ],
+    "today_date": "2025-09-15"
+  },
+  "bootstrap_log": {
+    "llm_reply": "{\n  \"persona_context\": {\n    \"role\": \"Maternal Health Program Manager\",\n    \"industry\": \"Healthcare Nonprofit\",\n    \"company\": \"Maternal Wellness Alliance\",\n    \"current_project\": \"Launching the 'Know the Signs' postpartum complication awareness campaign to educate new mothers and healthcare providers across the state.\",\n    \"phase\": \"Planning and stakeholder alignment\",\n    \"key_stakeholders\": [\n      {\"name\": \"Dr. Sarah Chen\", \"role\": \"Medical Director\", \"email\": \"s.chen@maternalwellness.org\"},\n      {\"name\": \"Michael Torres\", \"role\": \"Communications Director\", \"email\": \"m.torres@maternalwellness.org\"},\n      {\"name\": \"Jennifer Walsh\", \"role\": \"Community Outreach Lead\", \"email\": \"j.walsh@maternalwellness.org\"},\n      {\"name\": \"Dr. Amara Okonkwo\", \"role\": \"OB-GYN Partner, Riverside Medical Center\", \"email\": \"a.okonkwo@riversidemedical.org\"},\n      {\"name\": \"Rebecca Stein\", \"role\": \"Grants Manager\", \"email\": \"r.stein@maternalwellness.org\"}\n    ],\n    \"today_date\": \"2025-09-15\"\n  },\n  \"seed_mutations\": [\n    {\n      \"tool_name\": \"fs_write_file\",\n      \"args\": {\n        \"path\": \"/projects/know-the-signs/research/postpartum_complications_brief.txt\",\n        \"content\": \"POSTPARTUM COMPLICATIONS: KEY STATISTICS AND FINDINGS\\nCompiled: September 2025\\nSource: State Department of Health, CDC Maternal Mortality Review\\n\\nCRITICAL STATISTICS:\\n- 65% of pregnancy-related deaths occur in the postpartum period\\n- Leading causes: Hemorrhage (11.4%), Cardiomyopathy (10.7%), Thrombotic embolism (9.2%), Infection (8.6%)\\n- 60% of pregnancy-related deaths are preventable with timely intervention\\n- Average delay in seeking care: 3-5 days after symptom onset\\n\\nWARNING SIGNS REQUIRING IMMEDIATE MEDICAL ATTENTION:\\n1. Heavy bleeding (soaking through a pad in an hour)\\n2. Severe headache that won't go away\\n3. Vision changes\\n4. Swelling in hands or face\\n5. Chest pain or difficulty breathing\\n6. Fever over 100.4°F\\n7. Severe abdominal pain\\n8. Redness, warmth, or pain in legs\\n\\nRACIAL DISPARITIES:\\n- Black women are 3x more likely to die from pregnancy-related causes\\n- American Indian/Alaska Native women face 2.3x higher risk\\n- Contributing factors: Implicit bias, access to care, chronic stress\\n\\nBARRIERS TO CARE-SEEKING:\\n- Lack of knowledge about warning signs (47%)\\n- Fear of being perceived as overreacting (34%)\\n- Financial concerns (28%)\\n- Transportation issues (21%)\\n\\nRECOMMENDATIONS:\\n1. Standardize post-birth warning sign education before discharge\\n2. Implement 1-week and 3-week postpartum check-ins\\n3. Develop culturally competent educational materials\\n4. Partner with community health workers for follow-up\",\n        \"mime\": \"text/plain\"\n      }\n    },\n    {\n      \"tool_name\": \"fs_write_file\",\n      \"args\": {\n        \"path\": \"/projects/know-the-signs/campaign/media_contacts_draft.csv\",\n        \"content\": \"Outlet,Contact Name,Email,Phone,Notes\\nState Health Journal,Maria Gonzalez,m.gonzalez@statehealthjournal.com,555-234-1001,Previously covered maternal health funding story\\nCapitol Tribune,David Park,d.park@capitoltribune.com,555-234-1002,Interested in healthcare equity angles\\nWomen's Health Weekly,Frank Johnson,f.johnson@whweekly.com,555-234-1003,Needs 2-week lead time\\nMetro Morning Show,Angela Davis,bookings@metromorning.com,555-234-1004,Morning segment producer - prefers visual stories\\nCommunity Radio Network,Susan Lee,s.lee@crnetwork.org,555-234-1005,Community-focused programming\\nStatewide Health Report,Linda Chen,l.chen@shreport.org,555-234-1006,Monthly health policy show\\n\",\n        \"mime\": \"text/csv\"\n      }\n    },\n    {\n      \"tool_name\": \"email_send\",\n      \"args\": {\n        \"to\": [\"a.okonkwo@riversidemedical.org\"],\n        \"cc\": [\"s.chen@maternalwellness.org\"],\n        \"subject\": \"Partnership Proposal: 'Know the Signs' Campaign Materials for Riverside OB-GYN Clinics\",\n        \"body\": \"Dear Dr. Okonkwo,\\n\\nI hope this message finds you well. Following our brief conversation at the State Perinatal Quality Collaborative meeting last month, I'm reaching out to formally propose a partnership between Riverside Medical Center and the Maternal Wellness Alliance for our upcoming 'Know the Signs' postpartum complication awareness campaign.\\n\\nAs you know, our state continues to see preventable postpartum complications, with 60% of maternal deaths occurring after delivery. Our campaign aims to address this by ensuring every new mother receives clear, accessible information about warning signs before discharge.\\n\\nWe would like to invite Riverside Medical Center to serve as a pilot site for our educational materials, including:\\n\\n1. Patient-friendly discharge materials in English and Spanish\\n2. Waiting room posters and digital displays\\n3. A QR-coded video series featuring local healthcare providers discussing warning signs\\n4. A follow-up text message system for new mothers at 3, 7, and 14 days postpartum\\n\\nIn return, we would value your clinical expertise in reviewing our materials and your insights on implementation in a busy hospital setting. We also have funding to provide modest stipends for staff training time.\\n\\nCould we schedule a 30-minute call next week to discuss this opportunity? I'm available Tuesday or Thursday afternoon.\\n\\nThank you for considering this partnership. We believe Riverside's commitment to maternal health makes you an ideal partner for this initiative.\\n\\nWarm regards,\\nJordan Mitchell\\nMaternal Health Program Manager\\nMaternal Wellness Alliance\\nj.mitchell@maternalwellness.org\\n(555) 234-5678\",\n        \"attachments\": []\n      }\n    },\n    {\n      \"tool_name\": \"email_send\",\n      \"args\": {\n        \"to\": [\"m.torres@maternalwellness.org\", \"j.walsh@maternalwellness.org\"],\n        \"cc\": [\"s.chen@maternalwellness.org\"],\n        \"subject\": \"Campaign Timeline and Initial Assignments - 'Know the Signs'\",\n        \"body\": \"Hi Michael and Jennifer,\\n\\nI wanted to follow up on last week's program planning meeting with a summary of our campaign timeline and initial assignments for the 'Know the Signs' campaign.\\n\\nKEY MILESTONES:\\n- Sept 30: Finalize all educational materials for clinical review\\n- Oct 15: Complete clinical review and incorporate feedback\\n- Oct 22: Begin pilot site training at Riverside Medical Center\\n- Nov 1: Soft launch in pilot clinics\\n- Dec 1: Full campaign launch with media push\\n\\nINITIAL ASSIGNMENTS:\\n\\nMichael (Communications):\\n- Develop media outreach strategy and press kit\\n- Coordinate with our graphic designer on visual materials\\n- Draft social media content calendar for November/December\\n- Reach out to media contacts (see draft list in shared drive)\\n\\nJennifer (Outreach):\\n- Finalize list of community partner organizations for distribution\\n- Schedule meetings with WIC offices and community health centers\\n- Coordinate translation services for Spanish and Vietnamese materials\\n- Develop training outline for community health workers\\n\\nPlease review and let me know if you have any questions or concerns about these assignments. I've created a shared budget tracker and contact database in our workspace.\\n\\nOur next team check-in is scheduled for September 22nd at 2 PM.\\n\\nBest,\\nJordan\",\n        \"attachments\": []\n      }\n    },\n    {\n      \"tool_name\": \"cal_create_event\",\n      \"args\": {\n        \"title\": \"Medical Advisory Board Review - Campaign Materials\",\n        \"start\": \"2025-09-18T14:00:00\",\n        \"end\": \"2025-09-18T15:30:00\",\n        \"description\": \"Review draft educational materials for the 'Know the Signs' postpartum complication awareness campaign.\\n\\nAgenda:\\n1. Review patient discharge checklist (15 min)\\n2. Review poster and digital display content (20 min)\\n3. Review text message follow-up scripts (15 min)\\n4. Discussion of cultural competency and accessibility (20 min)\\n5. Next steps and timeline (20 min)\\n\\nMaterials to review will be shared via email by Sept 17.\",\n        \"location\": \"Maternal Wellness Alliance Conference Room B / Zoom\",\n        \"attendees\": [\n          {\"name\": \"Dr. Sarah Chen\", \"email\": \"s.chen@maternalwellness.org\"},\n          {\"name\": \"Dr. Amara Okonkwo\", \"email\": \"a.okonkwo@riversidemedical.org\"},\n          {\"name\": \"Dr. Lisa Park\", \"email\": \"l.park@statehealth.gov\"},\n          {\"name\": \"Michael Torres\", \"email\": \"m.torres@maternalwellness.org\"}\n        ]\n      }\n    },\n    {\n      \"tool_name\": \"cal_create_event\",\n      \"args\": {\n        \"title\": \"Campaign Kickoff Team Meeting\",\n        \"start\": \"2025-09-22T14:00:00\",\n        \"end\": \"2025-09-22T15:00:00\",\n        \"description\": \"Full team kickoff for 'Know the Signs' campaign.\\n\\nAttendees: Jordan Mitchell, Dr. Sarah Chen, Michael Torres, Jennifer Walsh, Rebecca Stein\\n\\nAgenda:\\n- Campaign overview and goals (10 min)\\n- Review timeline and milestones (15 min)\\n- Budget allocation review (10 min)\\n- Assignments and responsibilities (15 min)\\n- Q&A and discussion (10 min)\",\n        \"location\": \"Main Conference Room\",\n        \"attendees\": [\n          {\"name\": \"Dr. Sarah Chen\", \"email\": \"s.chen@maternalwellness.org\"},\n          {\"name\": \"Michael Torres\", \"email\": \"m.torres@maternalwellness.org\"},\n          {\"name\": \"Jennifer Walsh\", \"email\": \"j.walsh@maternalwellness.org\"},\n          {\"name\": \"Rebecca Stein\", \"email\": \"r.stein@maternalwellness.org\"}\n        ]\n      }\n    },\n    {\n      \"tool_name\": \"cal_create_event\",\n      \"args\": {\n        \"title\": \"Community Partner Outreach - WIC Office Meeting\",\n        \"start\": \"2025-09-25T10:00:00\",\n        \"end\": \"2025-09-25T11:00:00\",\n        \"description\": \"Meeting with Westside WIC Office to discuss partnership for distributing 'Know the Signs' materials.\\n\\nPoints to cover:\\n- Overview of campaign and educational materials\\n- Distribution opportunities through WIC appointments\\n- Training for WIC staff on warning signs\\n- Potential for hosting community workshops\\n\\nContact: Maria Santos, WIC Program Coordinator - m.santos@westsidewic.org\",\n        \"location\": \"Westside WIC Office, 450 Community Center Dr\",\n        \"attendees\": [\n          {\"name\": \"Jennifer Walsh\", \"email\": \"j.walsh@maternalwellness.org\"}\n        ]\n      }\n    },\n    {\n      \"tool_name\": \"docs_create\",\n      \"args\": {\n        \"title\": \"Know the Signs Campaign Strategy\",\n        \"folder\": \"/projects/know-the-signs/strategy\",\n        \"sections\": [\n          {\n            \"heading\": \"Campaign Overview\",\n            \"body\": \"The 'Know the Signs' campaign is a statewide initiative designed to reduce preventable postpartum complications by ensuring new mothers and their support networks can recognize warning signs and seek timely medical care.\\n\\nVISION: Every new mother in our state leaves the hospital knowing when and how to seek help for postpartum complications.\\n\\nGOAL: Reduce postpartum complication-related emergency visits by 25% and maternal mortality by 15% within 3 years.\"\n          },\n          {\n            \"heading\": \"Target Audiences\",\n            \"body\": \"PRIMARY: New mothers and their families (postpartum period through 12 weeks)\\n\\nSECONDARY:\\n- Healthcare providers (OB-GYNs, midwives, nurses, doulas)\\n- Hospital discharge planners\\n- Community health workers\\n- Family members and support persons\\n\\nPRIORITY POPULATIONS:\\n- Black and Indigenous women (3x and 2.3x higher mortality risk)\\n- Rural residents with limited healthcare access\\n- Non-English speakers requiring translated materials\\n- Medicaid recipients\"\n          },\n          {\n            \"heading\": \"Key Messages\",\n            \"body\": \"CORE MESSAGE: Your body goes through major changes after birth. Some symptoms are normal—but some need immediate medical attention. Know the signs.\\n\\nWARNING SIGNS (Memorable Framework):\\n\\\"STOP and call your provider if you notice:\\\"\\n- Soaking through a pad in an hour\\n- Temperature over 100.4°F\\n- Severe pain or headache\\n- Heavy bleeding with clots\\n- Chest pain or trouble breathing\\n- Obvious swelling in hands or face\\n\\nEMPOWERMENT MESSAGE: You know your body best. If something feels wrong, speak up. It could save your life.\"\n          },\n          {\n            \"heading\": \"Distribution Channels\",\n            \"body\": \"HEALTHCARE SETTINGS:\\n- Hospital discharge packets\\n- OB-GYN clinic waiting rooms\\n- Prenatal class materials\\n- Postpartum appointment follow-up cards\\n\\nCOMMUNITY SETTINGS:\\n- WIC offices\\n- Community health centers\\n- Home visiting programs\\n- Faith-based organizations\\n- Libraries and community centers\\n\\nDIGITAL:\\n- Social media campaign (Instagram, Facebook, TikTok)\\n- Text message follow-up program\\n- QR-coded video content\\n- Website resource hub\"\n          }\n        ]\n      }\n    },\n    {\n      \"tool_name\": \"docs_create\",\n      \"args\": {\n        \"title\": \"Patient Discharge Checklist - Postpartum Warning Signs\",\n        \"folder\": \"/projects/know-the-signs/materials\",\n        \"sections\": [\n          {\n            \"heading\": \"Before You Leave the Hospital\",\n            \"body\": \"Congratulations on your new baby! As you prepare to go home, it's important to understand how to care for yourself during your recovery. Most women recover well, but some develop complications that need medical attention.\\n\\nThis checklist will help you know when to call your healthcare provider or go to the emergency room.\"\n          },\n          {\n            \"heading\": \"Call Your Healthcare Provider RIGHT AWAY If You Have:\",\n            \"body\": \"☐ Bleeding that soaks through a pad in one hour or less\\n☐ Bleeding with clots bigger than an egg\\n☐ Fever over 100.4°F (38°C)\\n☐ Severe headache that won't go away with medication\\n☐ Vision changes (blurriness, seeing spots, sensitivity to light)\\n☐ Swelling in your hands, face, or legs that gets worse\\n☐ Redness, warmth, or pain in your legs (especially calves)\\n☐ Severe abdominal pain\\n☐ Pain or burning when urinating\\n☐ Sadness or anxiety that makes it hard to care for yourself or your baby\\n☐ Thoughts of harming yourself or your baby (CALL 988 immediately)\"\n          },\n          {\n            \"heading\": \"Go to the Emergency Room Or Call 911 If You Have:\",\n            \"body\": \"☐ Chest pain or pressure\\n☐ Difficulty breathing or shortness of breath\\n☐ Fainting or feeling like you might faint\\n☐ Heavy bleeding that won't stop\\n☐ Seizures\\n☐ Sudden, severe swelling\\n\\nThese symptoms could be signs of a serious condition. Don't wait—get help immediately.\"\n          },\n          {\n            \"heading\": \"Your Follow-Up Care\",\n            \"body\": \"Your postpartum check-up is scheduled for: _________________\\n\\nYour healthcare provider: _________________\\nPhone number: _________________\\n\\nHospital where you gave birth: _________________\\nPhone number: _________________\\n\\nEmergency contact: _________________\\nPhone: _________________\"\n          }\n        ]\n      }\n    },\n    {\n      \"tool_name\": \"sheets_create\",\n      \"args\": {\n        \"title\": \"Know the Signs - Campaign Budget\",\n        \"folder\": \"/projects/know-the-signs/finance\",\n        \"cells\": {\n          \"A1\": \"Budget Category\",\n          \"B1\": \"Description\",\n          \"C1\": \"Allocated\",\n          \"D1\": \"Spent\",\n          \"E1\": \"Remaining\",\n          \"A2\": \"Materials Development\",\n          \"B2\": \"Design, printing, translation\",\n          \"C2\": 15000,\n          \"D2\": 2500,\n          \"E2\": \"=C2-D2\",\n          \"A3\": \"Digital Campaign\",\n          \"B3\": \"Social media ads, video production\",\n          \"C3\": 12000,\n          \"D3\": 0,\n          \"E3\": \"=C3-D3\",\n          \"A4\": \"Community Outreach\",\n          \"B4\": \"Partner meetings, workshops, distribution\",\n          \"C4\": 8000,\n          \"D4\": 500,\n          \"E4\": \"=C4-D4\",\n          \"A5\": \"Training\",\n          \"B5\": \"Staff and partner training sessions\",\n          \"C5\": 5000,\n          \"D5\": 0,\n          \"E5\": \"=C5-D5\",\n          \"A6\": \"Evaluation\",\n          \"B6\": \"Data collection and analysis\",\n          \"C6\": 4000,\n          \"D6\": 0,\n          \"E6\": \"=C6-D6\",\n          \"A7\": \"Contingency\",\n          \"B7\": \"Unexpected costs\",\n          \"C7\": 3000,\n          \"D7\": 0,\n          \"E7\": \"=C7-D7\",\n          \"A8\": \"TOTAL\",\n          \"B8\": \"\",\n          \"C8\": \"=SUM(C2:C7)\",\n          \"D8\": \"=SUM(D2:D7)\",\n          \"E8\": \"=SUM(E2:E7)\"\n        }\n      }\n    },\n    {\n      \"tool_name\": \"sheets_create\",\n      \"args\": {\n        \"title\": \"Community Partner Database\",\n        \"folder\": \"/projects/know-the-signs/outreach\",\n        \"cells\": {\n          \"A1\": \"Organization\",\n          \"B1\": \"Type\",\n          \"C1\": \"Contact Name\",\n          \"D1\": \"Email\",\n          \"E1\": \"Phone\",\n          \"F1\": \"Status\",\n          \"G1\": \"Notes\",\n          \"A2\": \"Westside WIC Office\",\n          \"B2\": \"Government\",\n          \"C2\": \"Maria Santos\",\n          \"D2\": \"m.santos@westsidewic.org\",\n          \"E2\": \"555-123-4001\",\n          \"F2\": \"Meeting Scheduled\",\n          \"G2\": \"Sept 25 meeting; serves 800+ families annually\",\n          \"A3\": \"Riverside Medical Center\",\n          \"B3\": \"Hospital\",\n          \"C3\": \"Dr. Amara Okonkwo\",\n          \"D3\": \"a.okonkwo@riversidemedical.org\",\n          \"E3\": \"555-123-5001\",\n          \"F3\": \"Partnership Proposed\",\n          \"G3\": \"Potential pilot site; high-volume OB-GYN\",\n          \"A4\": \"State Perinatal Quality Collaborative\",\n          \"B4\": \"Coalition\",\n          \"C4\": \"Dr. Lisa Park\",\n          \"D4\": \"l.park@statehealth.gov\",\n          \"E4\": \"555-123-6001\",\n          \"F4\": \"Supporting\",\n          \"G4\": \"Endorsed campaign; will share with member hospitals\",\n          \"A5\": \"Community Health Center Network\",\n          \"B5\": \"FQHC\",\n          \"C5\": \"Thomas Rivera\",\n          \"D5\": \"t.rivera@chcnetwork.org\",\n          \"E5\": \"555-123-7001\",\n          \"F5\": \"Initial Contact\",\n          \"G5\": \"Serves uninsured/underinsured; 5 clinic sites\",\n          \"A6\": \"New Mothers Support Group\",\n          \"B6\": \"Nonprofit\",\n          \"C6\": \"Ashanti Williams\",\n          \"D6\": \"a.williams@nmsupport.org\",\n          \"E6\": \"555-123-8001\",\n          \"F6\": \"Interested\",\n          \"G6\": \"Peer support model; strong in Black community\"\n        }\n      }\n    },\n    {\n      \"tool_name\": \"email_list\",\n      \"args\": {\n        \"folder\": \"inbox\",\n        \"limit\": 5\n      }\n    }\n  ]\n}",
+    "parsed_ok": true,
+    "executions": [
+      {
+        "step": 1,
+        "tool_name": "fs_write_file",
+        "ok": true,
+        "result": {
+          "ok": true,
+          "path": "/projects/know-the-signs/research/postpartum_complications_brief.txt",
+          "created": true,
+          "size": 1432
+        }
+      },
+      {
+        "step": 2,
+        "tool_name": "fs_write_file",
+        "ok": true,
+        "result": {
+          "ok": true,
+          "path": "/projects/know-the-signs/campaign/media_contacts_draft.csv",
+          "created": true,
+          "size": 683
+        }
+      },
+      {
+        "step": 3,
+        "tool_name": "email_send",
+        "ok": true,
+        "result": {
+          "ok": true,
+          "id": "msg_000001",
+          "thread_id": "thr_000001",
+          "folder": "sent"
+        }
+      },
+      {
+        "step": 4,
+        "tool_name": "email_send",
+        "ok": true,
+        "result": {
+          "ok": true,
+          "id": "msg_000002",
+          "thread_id": "thr_000002",
+          "folder": "sent"
+        }
+      },
+      {
+        "step": 5,
+        "tool_name": "cal_create_event",
+        "ok": true,
+        "result": {
+          "ok": true,
+          "id": "evt_000001",
+          "event": {
+            "id": "evt_000001",
+            "title": "Medical Advisory Board Review - Campaign Materials",
+            "start": "2025-09-18T14:00:00",
+            "end": "2025-09-18T15:30:00",
+            "description": "Review draft educational materials for the 'Know the Signs' postpartum complication awareness campaign.\n\nAgenda:\n1. Review patient discharge checklist (15 min)\n2. Review poster and digital display content (20 min)\n3. Review text message follow-up scripts (15 min)\n4. Discussion of cultural competency and accessibility (20 min)\n5. Next steps and timeline (20 min)\n\nMaterials to review will be shared via email by Sept 17.",
+            "location": "Maternal Wellness Alliance Conference Room B / Zoom",
+            "attendees": [
+              {
+                "name": "Dr. Sarah Chen",
+                "email": "s.chen@maternalwellness.org"
+              },
+              {
+                "name": "Dr. Amara Okonkwo",
+                "email": "a.okonkwo@riversidemedical.org"
+              },
+              {
+                "name": "Dr. Lisa Park",
+                "email": "l.park@statehealth.gov"
+              },
+              {
+                "name": "Michael Torres",
+                "email": "m.torres@maternalwellness.org"
+              }
+            ],
+            "organizer": "self@company.com"
+          }
+        }
+      },
+      {
+        "step": 6,
+        "tool_name": "cal_create_event",
+        "ok": true,
+        "result": {
+          "ok": true,
+          "id": "evt_000002",
+          "event": {
+            "id": "evt_000002",
+            "title": "Campaign Kickoff Team Meeting",
+            "start": "2025-09-22T14:00:00",
+            "end": "2025-09-22T15:00:00",
+            "description": "Full team kickoff for 'Know the Signs' campaign.\n\nAttendees: Jordan Mitchell, Dr. Sarah Chen, Michael Torres, Jennifer Walsh, Rebecca Stein\n\nAgenda:\n- Campaign overview and goals (10 min)\n- Review timeline and milestones (15 min)\n- Budget allocation review (10 min)\n- Assignments and responsibilities (15 min)\n- Q&A and discussion (10 min)",
+            "location": "Main Conference Room",
+            "attendees": [
+              {
+                "name": "Dr. Sarah Chen",
+                "email": "s.chen@maternalwellness.org"
+              },
+              {
+                "name": "Michael Torres",
+                "email": "m.torres@maternalwellness.org"
+              },
+              {
+                "name": "Jennifer Walsh",
+                "email": "j.walsh@maternalwellness.org"
+              },
+              {
+                "name": "Rebecca Stein",
+                "email": "r.stein@maternalwellness.org"
+              }
+            ],
+            "organizer": "self@company.com"
+          }
+        }
+      },
+      {
+        "step": 7,
+        "tool_name": "cal_create_event",
+        "ok": true,
+        "result": {
+          "ok": true,
+          "id": "evt_000003",
+          "event": {
+            "id": "evt_000003",
+            "title": "Community Partner Outreach - WIC Office Meeting",
+            "start": "2025-09-25T10:00:00",
+            "end": "2025-09-25T11:00:00",
+            "description": "Meeting with Westside WIC Office to discuss partnership for distributing 'Know the Signs' materials.\n\nPoints to cover:\n- Overview of campaign and educational materials\n- Distribution opportunities through WIC appointments\n- Training for WIC staff on warning signs\n- Potential for hosting community workshops\n\nContact: Maria Santos, WIC Program Coordinator - m.santos@westsidewic.org",
+            "location": "Westside WIC Office, 450 Community Center Dr",
+            "attendees": [
+              {
+                "name": "Jennifer Walsh",
+                "email": "j.walsh@maternalwellness.org"
+              }
+            ],
+            "organizer": "self@company.com"
+          }
+        }
+      },
+      {
+        "step": 8,
+        "tool_name": "docs_create",
+        "ok": true,
+        "result": {
+          "ok": true,
+          "id": "doc_000001",
+          "section_count": 4
+        }
+      },
+      {
+        "step": 9,
+        "tool_name": "docs_create",
+        "ok": true,
+        "result": {
+          "ok": true,
+          "id": "doc_000002",
+          "section_count": 4
+        }
+      },
+      {
+        "step": 10,
+        "tool_name": "sheets_create",
+        "ok": true,
+        "result": {
+          "ok": true,
+          "id": "sht_000001",
+          "cell_count": 40
+        }
+      },
+      {
+        "step": 11,
+        "tool_name": "sheets_create",
+        "ok": true,
+        "result": {
+          "ok": true,
+          "id": "sht_000002",
+          "cell_count": 42
+        }
+      },
+      {
+        "step": 12,
+        "tool_name": "email_list",
+        "ok": true,
+        "result": {
+          "ok": true,
+          "folder": "inbox",
+          "count": 0,
+          "headers": []
+        }
+      }
+    ]
+  }
+}

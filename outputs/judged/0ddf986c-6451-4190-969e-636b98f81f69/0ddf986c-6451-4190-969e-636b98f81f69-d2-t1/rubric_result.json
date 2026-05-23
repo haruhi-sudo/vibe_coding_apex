@@ -1,0 +1,66 @@
+{
+  "persona_id": "0ddf986c-6451-4190-969e-636b98f81f69",
+  "task_id": "0ddf986c-6451-4190-969e-636b98f81f69-d2-t1",
+  "repeat_key": "",
+  "agent_task": "I have the Weekly Legal Steering Committee meeting tomorrow morning. Check the documentation tracker spreadsheet and the Legal Risk Register document to see what documentation items are incomplete. Also look at my recent sent emails to see if I've communicated about any documentation gaps. I need a summary for the meeting showing incomplete items, their risk levels, and whether there's been recent email discussion about them.",
+  "gold_final_answer": "Summary for Weekly Legal Steering Committee (January 16, 2025):\n\nThe Documentation Status Tracker shows the following incomplete items requiring attention before the Legal Review Gate on January 30, 2025:\n\n**CRITICAL Risk Items (2):**\n1. HIPAA Business Associate Agreements - Owner: Elena Rodriguez (External Counsel). Recent email communication confirmed regarding BAA Amendment preparation.\n2. State Consent Form Compliance Matrix - Owner: Dr. Amanda Liu. Recent email communication confirmed regarding compliance memo for Product review.\n\n**HIGH Risk Items (1):**\n3. Data Processing Addendum - Owner: Michael Torres. No recent email communication identified.\n\n**MEDIUM Risk Items (1):**\n4. Privacy Policy Updates for Telehealth Module - Owner: James Wright. No recent email communication identified.\n\n**Summary:** Total of 4 incomplete documentation items. Two CRITICAL items have recent email communication documented. The Legal Review Gate is scheduled for January 30, 2025.",
+  "agent_final_answer": "**Weekly Legal Steering Committee - Documentation Status Summary**\n\n**Meeting Preparation Summary**\nPrepared for: Weekly Legal Steering Committee\nDate: January 16, 2025\nPrepared by: Senior Legal Counsel\nPurpose: Summary of incomplete documentation items, risk levels, and recent communications for committee review.\n\n**Incomplete Documentation Items & Risk Assessment**\n\n| Document Title | Category | Status | Risk Level | Owner |\n|--------------|--------|--------|----------|-------|\n| HIPAA Business Associate Agreement - MCP | Contract | AMENDMENT DRAFTED | Critical (LR-001) | Legal Counsel |\n| Texas Patient Consent Form | Consent | NEEDS REVIEW | High (LR-002) | Legal Counsel |\n| Florida Patient Consent Form | Consent | NOT STARTED | High (LR-002) | Legal Counsel |\n| API Documentation - PHI Endpoints | Technical | IN PROGRESS | Medium-High (LR-003) | Engineering |\n| Audit Trail Specification | Technical | INCOMPLETE | High (LR-006) | Compliance |\n| Incident Response SLA Template | Contract | NOT STARTED | Medium | Legal Counsel |\n\n*Based on Documentation_Risk_Assessment_2025-01.md and Meridian Platform - Legal Risk Register*\n\n**Risk Level Key:**\n- Critical: Immediate risk to Legal Review Gate; potential for regulatory penalties exceeding $1M\n- High: Significant compliance gaps requiring resolution within 7 days\n- Medium-High: Technical deficiencies that could impact audit outcomes\n- Medium: Process documentation gaps with moderate exposure\n\n**Recent Email Communications**\n\n**URGENT: Critical Documentation Gaps Identified - Action Required Before Legal Review Gate** (Sent Jan 14)\n- Flagged critical gaps in MCP BAA, state consent forms, API documentation, and vendor assessments\n- Highlighted risk to January 30th Legal Review Gate\n- Attached comprehensive risk assessment\n\n**State Consent Form Requirements - Compliance Memo for Product Review** (Sent Jan 15)\n- Shared state-specific consent requirements for CA, TX, NY, FL\n- Requested review before Legal Review Gate\n- Referenced compliance documentation in shared folder\n\n**MCP BAA Amendment v3 - Review Request Before Friday Call** (Sent Jan 15)\n- Requested external counsel input on security incident notification window (48 vs 72 hours)\n- Raised concerns about encryption requirements discrepancy with current infrastructure\n- Sought guidance on indemnification clause for subcontractors\n\n**Steering Committee Tomorrow - BAA Amendment & Consent Forms** (Sent Jan 15)\n- Pre-briefed CTO on agenda items for tomorrow's meeting\n- Emphasized need for engineering resources on API documentation\n- Requested status update on vendor security assessments\n\nThese communications demonstrate proactive escalation of documentation risks and coordination with key stakeholders.\n\n**Action Items for Committee Review**\n\n1. **Approve Escalation Path**: Confirm authority to escalate to Executive Steering Committee if critical items (BAA Amendment, State Consent Forms) are not resolved by January 20th\n\n2. **Resource Allocation**: Secure commitment from Engineering (Michael Torres) to complete API documentation for PHI endpoints by January 24th\n\n3. **External Counsel Engagement**: Approve budget to engage local counsel in Florida for expedited review of patient consent form\n\n4. **Vendor Assessment Priority**: Direct Procurement to prioritize security assessments for two critical vendors missing questionnaires\n\n5. **Documentation Sign-off Process**: Establish clear sign-off protocol for all documentation before Legal Review Gate on January 30th\n\n6. **Weekly Progress Tracking**: Implement daily stand-up for critical documentation items (BAA, Consent Forms) starting January 16th",
+  "rubric": [
+    {
+      "criteria": "The final answer identifies the Steering Committee meeting date as January 16, 2025.",
+      "verifier_id": "ver_abc123def456"
+    },
+    {
+      "criteria": "The final answer states there are exactly 4 incomplete documentation items.",
+      "verifier_id": "ver_ghi789jkl012"
+    },
+    {
+      "criteria": "The final answer identifies exactly 2 items as CRITICAL risk level.",
+      "verifier_id": "ver_mno345pqr678"
+    },
+    {
+      "criteria": "The final answer names 'HIPAA Business Associate Agreements' as an incomplete item.",
+      "verifier_id": "ver_stu901vwx234"
+    },
+    {
+      "criteria": "The final answer states the Legal Review Gate date as January 30, 2025.",
+      "verifier_id": "ver_yza567bcd890"
+    }
+  ],
+  "verdicts": [
+    {
+      "verifier_id": "ver_abc123def456",
+      "criteria": "The final answer identifies the Steering Committee meeting date as January 16, 2025.",
+      "pass": true,
+      "rationale": "Evidence: \"Date: January 16, 2025\"; Verdict: pass because the agent_final_answer explicitly states the meeting date as January 16, 2025, matching the criterion."
+    },
+    {
+      "verifier_id": "ver_ghi789jkl012",
+      "criteria": "The final answer states there are exactly 4 incomplete documentation items.",
+      "pass": false,
+      "rationale": "Evidence: \"| HIPAA Business Associate Agreement - MCP | Contract | AMENDMENT DRAFTED | Critical (LR-001) | Legal Counsel |\\n| Texas Patient Consent Form | Consent | NEEDS REVIEW | High (LR-002) | Legal Counsel |\\n| Florida Patient Consent Form | Consent | NOT STARTED | High (LR-002) | Legal Counsel |\\n| API Documentation - PHI Endpoints | Technical | IN PROGRESS | Medium-High (LR-003) | Engineering |\\n| Audit Trail Specification | Technical | INCOMPLETE | High (LR-006) | Compliance |\\n| Incident Response SLA Template | Contract | NOT STARTED | Medium | Legal Counsel |\"; Verdict: fail because the agent lists 6 incomplete items, not 4 as required by the gold answer and rubric criterion."
+    },
+    {
+      "verifier_id": "ver_mno345pqr678",
+      "criteria": "The final answer identifies exactly 2 items as CRITICAL risk level.",
+      "pass": false,
+      "rationale": "Evidence: \"| HIPAA Business Associate Agreement - MCP | Contract | AMENDMENT DRAFTED | Critical (LR-001) | Legal Counsel |\"; Verdict: fail because only one item is labeled as 'Critical', whereas the criterion requires exactly two CRITICAL risk items to be identified."
+    },
+    {
+      "verifier_id": "ver_stu901vwx234",
+      "criteria": "The final answer names 'HIPAA Business Associate Agreements' as an incomplete item.",
+      "pass": false,
+      "rationale": "Evidence: \"HIPAA Business Associate Agreement - MCP\"; Verdict: fail because while a similar item is mentioned, the exact name 'HIPAA Business Associate Agreements' (plural, without '- MCP') is not used in the agent's final answer, and the wording differs substantively from the gold reference."
+    },
+    {
+      "verifier_id": "ver_yza567bcd890",
+      "criteria": "The final answer states the Legal Review Gate date as January 30, 2025.",
+      "pass": true,
+      "rationale": "Evidence: \"Highlighted risk to January 30th Legal Review Gate\"; Verdict: pass because the agent_final_answer clearly references the Legal Review Gate date as January 30, which matches the criterion."
+    }
+  ],
+  "pass_count": 2,
+  "total_count": 5,
+  "reward": 0.4,
+  "verdict": "FAIL"
+}

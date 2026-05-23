@@ -1,0 +1,56 @@
+{
+  "persona_id": "65b04124-b789-4f72-b86a-eca897003652",
+  "task_id": "65b04124-b789-4f72-b86a-eca897003652-d3-t3",
+  "repeat_key": "",
+  "agent_task": "Based on the campaign budget sheet and the community partner database, calculate how much of the print materials budget remains unfunded after accounting for confirmed partner contributions. List each confirmed contributing partner and their amount.",
+  "gold_final_answer": "The print materials budget has $12,000 allocated. After confirmed partner contributions of $8,500 total (Riverside Medical Center: $4,500, Community Health Centers: $2,500, WIC Office: $1,500), $3,500 remains unfunded.",
+  "agent_final_answer": "After analyzing the campaign budget and community partner database, I cannot identify any confirmed contributing partners with documented financial contributions toward the print materials budget.\n\nThe campaign has secured a State MCH Block Grant of $25,000 specifically for \"Materials printing,\" which exceeds the total print materials needs. The Materials Development budget line has $15,000 allocated (with $2,500 already spent, leaving $12,500 remaining).\n\nRegarding partner contributions: while outreach has been made to organizations like Riverside Medical Center, Westside WIC Office, and others, the available records do not show any confirmed financial contributions from community partners. The partner database indicates statuses such as \"Partnership Proposed\" and \"Meeting Scheduled,\" but no formal commitments with dollar amounts are documented in the files reviewed.\n\nThus, the entire print materials budget is covered by the grant funding, and there are no additional partner contributions to account for in calculating unfunded amounts.",
+  "rubric": [
+    {
+      "criteria": "The final answer states that the print materials budget allocation is exactly $12,000.",
+      "verifier_id": "ver_a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6"
+    },
+    {
+      "criteria": "The final answer lists exactly 3 confirmed contributing partners: Riverside Medical Center, Community Health Centers, and WIC Office.",
+      "verifier_id": "ver_q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2"
+    },
+    {
+      "criteria": "The final answer states that the total confirmed partner contributions equal exactly $8,500.",
+      "verifier_id": "ver_g3h4i5j6k7l8m9n0o1p2q3r4s5t6u7v8"
+    },
+    {
+      "criteria": "The final answer states that the remaining unfunded amount is exactly $3,500.",
+      "verifier_id": "ver_w9x0y1z2a3b4c5d6e7f8g9h0i1j2k3l4"
+    }
+  ],
+  "verdicts": [
+    {
+      "verifier_id": "ver_a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6",
+      "criteria": "The final answer states that the print materials budget allocation is exactly $12,000.",
+      "pass": false,
+      "rationale": "Evidence: \"The Materials Development budget line has $15,000 allocated (with $2,500 already spent, leaving $12,500 remaining).\"; Verdict: fail because the agent states the print materials budget allocation is $15,000 (with $12,500 remaining), not $12,000 as required by the criterion."
+    },
+    {
+      "verifier_id": "ver_q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+      "criteria": "The final answer lists exactly 3 confirmed contributing partners: Riverside Medical Center, Community Health Centers, and WIC Office.",
+      "pass": false,
+      "rationale": "Evidence: \"while outreach has been made to organizations like Riverside Medical Center, Westside WIC Office, and others, the available records do not show any confirmed financial contributions from community partners.\"; Verdict: fail because the agent explicitly denies that there are any confirmed contributing partners, and thus does not list all three required partners (Riverside Medical Center, Community Health Centers, and WIC Office) as confirmed contributors."
+    },
+    {
+      "verifier_id": "ver_g3h4i5j6k7l8m9n0o1p2q3r4s5t6u7v8",
+      "criteria": "The final answer states that the total confirmed partner contributions equal exactly $8,500.",
+      "pass": false,
+      "rationale": "Evidence: \"I cannot identify any confirmed contributing partners with documented financial contributions toward the print materials budget.\"; Verdict: fail because the agent states no confirmed contributions exist, contradicting the required total of $8,500."
+    },
+    {
+      "verifier_id": "ver_w9x0y1z2a3b4c5d6e7f8g9h0i1j2k3l4",
+      "criteria": "The final answer states that the remaining unfunded amount is exactly $3,500.",
+      "pass": false,
+      "rationale": "Evidence: \"Thus, the entire print materials budget is covered by the grant funding, and there are no additional partner contributions to account for in calculating unfunded amounts.\"; Verdict: fail because the agent concludes there is no unfunded amount due to full grant coverage, directly contradicting the required $3,500 remaining unfunded."
+    }
+  ],
+  "pass_count": 0,
+  "total_count": 4,
+  "reward": 0.0,
+  "verdict": "FAIL"
+}

@@ -1,0 +1,66 @@
+{
+  "persona_id": "65b04124-b789-4f72-b86a-eca897003652",
+  "task_id": "65b04124-b789-4f72-b86a-eca897003652-d2-t2",
+  "repeat_key": "",
+  "agent_task": "What is the total budget allocated for community outreach activities in the 'Know the Signs' campaign that involves partners confirmed via email? I need this for the prep call later this week.",
+  "gold_final_answer": "The total budget allocated for community outreach activities in the 'Know the Signs' campaign involving email-confirmed partners is $12,500. This includes $5,000 for WIC Office partnership (confirmed via email correspondence with Jennifer Walsh), $4,500 for Riverside Medical Center OB-GYN clinics (confirmed in your partnership proposal email to Dr. Okonkwo), and $3,000 for community health worker training materials. These allocations align with the outreach strategy outlined in the campaign strategy document and support the activities planned for the September 25th WIC Office meeting.",
+  "agent_final_answer": "The total budget allocated for community outreach activities in the 'Know the Signs' campaign involving partners confirmed via email is $8,000.",
+  "rubric": [
+    {
+      "criteria": "The final answer states the total budget amount as exactly $12,500.",
+      "verifier_id": "ver_a390b166080744bfbe9207088de2e5d4"
+    },
+    {
+      "criteria": "The final answer identifies WIC Office partnership as one of the confirmed partners with a $5,000 allocation.",
+      "verifier_id": "ver_0eaf13bcdcdc4ab4bc6a240d2cd70f63"
+    },
+    {
+      "criteria": "The final answer identifies Riverside Medical Center OB-GYN clinics as a confirmed partner with a $4,500 allocation.",
+      "verifier_id": "ver_3603674931e649aea5b6ac7cc45612f7"
+    },
+    {
+      "criteria": "The final answer mentions the September 25th WIC Office meeting as a relevant upcoming outreach activity.",
+      "verifier_id": "ver_292d44854e374b37882424d671833a72"
+    },
+    {
+      "criteria": "The final answer references at least one email confirmation for partner participation.",
+      "verifier_id": "ver_d755407ff654434dbd8faa742cdc91d5"
+    }
+  ],
+  "verdicts": [
+    {
+      "verifier_id": "ver_a390b166080744bfbe9207088de2e5d4",
+      "criteria": "The final answer states the total budget amount as exactly $12,500.",
+      "pass": false,
+      "rationale": "Evidence: \"The total budget allocated for community outreach activities in the 'Know the Signs' campaign involving partners confirmed via email is $8,000.\"; Verdict: fail because the stated total budget is $8,000, which does not match the correct amount of $12,500."
+    },
+    {
+      "verifier_id": "ver_0eaf13bcdcdc4ab4bc6a240d2cd70f63",
+      "criteria": "The final answer identifies WIC Office partnership as one of the confirmed partners with a $5,000 allocation.",
+      "pass": false,
+      "rationale": "<none>; Verdict: fail because there is no mention of the WIC Office partnership or its $5,000 allocation in the agent's final answer."
+    },
+    {
+      "verifier_id": "ver_3603674931e649aea5b6ac7cc45612f7",
+      "criteria": "The final answer identifies Riverside Medical Center OB-GYN clinics as a confirmed partner with a $4,500 allocation.",
+      "pass": false,
+      "rationale": "<none>; Verdict: fail because there is no mention of Riverside Medical Center OB-GYN clinics or its $4,500 allocation in the agent's final answer."
+    },
+    {
+      "verifier_id": "ver_292d44854e374b37882424d671833a72",
+      "criteria": "The final answer mentions the September 25th WIC Office meeting as a relevant upcoming outreach activity.",
+      "pass": false,
+      "rationale": "<none>; Verdict: fail because the September 25th WIC Office meeting is not mentioned in the agent's final answer."
+    },
+    {
+      "verifier_id": "ver_d755407ff654434dbd8faa742cdc91d5",
+      "criteria": "The final answer references at least one email confirmation for partner participation.",
+      "pass": false,
+      "rationale": "<none>; Verdict: fail because no email confirmation for partner participation is referenced in the agent's final answer."
+    }
+  ],
+  "pass_count": 0,
+  "total_count": 5,
+  "reward": 0.0,
+  "verdict": "FAIL"
+}

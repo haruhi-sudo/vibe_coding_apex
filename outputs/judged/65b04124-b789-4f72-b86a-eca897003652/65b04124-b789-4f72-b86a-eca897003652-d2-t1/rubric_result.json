@@ -1,0 +1,66 @@
+{
+  "persona_id": "65b04124-b789-4f72-b86a-eca897003652",
+  "task_id": "65b04124-b789-4f72-b86a-eca897003652-d2-t1",
+  "repeat_key": "",
+  "agent_task": "I'm preparing for Thursday's Medical Advisory Board review. Can you find that meeting and tell me the date? Then look at our campaign budget sheet and community partner database - what folders are they stored in? Also find the patient discharge checklist - what folder is it in? Finally, find the email I sent last week about preparing for this meeting - what's the subject line?",
+  "gold_final_answer": "The Medical Advisory Board review is scheduled for September 18, 2025. The campaign budget sheet is stored in /projects/know-the-signs/finance. The community partner database is stored in /projects/know-the-signs/outreach. The patient discharge checklist is stored in /projects/know-the-signs/materials. The email about preparing for the meeting has the subject 'Prep for Thursday's Medical Advisory Board Review - Questions on Discharge Materials'.",
+  "agent_final_answer": "The Medical Advisory Board review meeting is scheduled for Thursday, September 18, 2025, from 14:00-15:30.\n\nThe campaign materials are stored in the following folders:\n- The campaign budget sheet (\"Know the Signs - Campaign Budget\") is in folder: /projects/know-the-signs/finance\n- The community partner database (\"Community Partner Database\") is in folder: /projects/know-the-signs/outreach\n- The patient discharge checklist (\"Patient Discharge Checklist - Postpartum Warning Signs\") is in folder: /projects/know-the-signs/materials\n\nThe subject line of the email you sent last week about preparing for this meeting is: \"Prep for Thursday's Medical Advisory Board Review - Questions on Discharge Materials\"",
+  "rubric": [
+    {
+      "criteria": "The final answer states the meeting date is September 18, 2025.",
+      "verifier_id": "ver_001"
+    },
+    {
+      "criteria": "The final answer states the budget sheet folder is /projects/know-the-signs/finance.",
+      "verifier_id": "ver_002"
+    },
+    {
+      "criteria": "The final answer states the partner database folder is /projects/know-the-signs/outreach.",
+      "verifier_id": "ver_003"
+    },
+    {
+      "criteria": "The final answer states the checklist folder is /projects/know-the-signs/materials.",
+      "verifier_id": "ver_004"
+    },
+    {
+      "criteria": "The final answer states the email subject is 'Prep for Thursday's Medical Advisory Board Review - Questions on Discharge Materials'.",
+      "verifier_id": "ver_005"
+    }
+  ],
+  "verdicts": [
+    {
+      "verifier_id": "ver_001",
+      "criteria": "The final answer states the meeting date is September 18, 2025.",
+      "pass": true,
+      "rationale": "Evidence: \"The Medical Advisory Board review meeting is scheduled for Thursday, September 18, 2025\"; Verdict: pass because the agent_final_answer explicitly states the correct meeting date of September 18, 2025, matching the gold reference."
+    },
+    {
+      "verifier_id": "ver_002",
+      "criteria": "The final answer states the budget sheet folder is /projects/know-the-signs/finance.",
+      "pass": true,
+      "rationale": "Evidence: \"/projects/know-the-signs/finance\"; Verdict: pass because the agent_final_answer correctly identifies the campaign budget sheet's folder as /projects/know-the-signs/finance, which matches the rubric criterion."
+    },
+    {
+      "verifier_id": "ver_003",
+      "criteria": "The final answer states the partner database folder is /projects/know-the-signs/outreach.",
+      "pass": true,
+      "rationale": "Evidence: \"/projects/know-the-signs/outreach\"; Verdict: pass because the agent_final_answer correctly states that the community partner database is in /projects/know-the-signs/outreach, consistent with the gold answer."
+    },
+    {
+      "verifier_id": "ver_004",
+      "criteria": "The final answer states the checklist folder is /projects/know-the-signs/materials.",
+      "pass": true,
+      "rationale": "Evidence: \"/projects/know-the-signs/materials\"; Verdict: pass because the agent_final_answer specifies the patient discharge checklist is in /projects/know-the-signs/materials, which matches the expected folder path."
+    },
+    {
+      "verifier_id": "ver_005",
+      "criteria": "The final answer states the email subject is 'Prep for Thursday's Medical Advisory Board Review - Questions on Discharge Materials'.",
+      "pass": true,
+      "rationale": "Evidence: \"Prep for Thursday's Medical Advisory Board Review - Questions on Discharge Materials\"; Verdict: pass because the agent_final_answer quotes the exact subject line of the email as specified in the rubric."
+    }
+  ],
+  "pass_count": 5,
+  "total_count": 5,
+  "reward": 1.0,
+  "verdict": "PASS"
+}

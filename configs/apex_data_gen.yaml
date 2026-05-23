@@ -1,0 +1,52 @@
+# APEX-style data generation config
+# Each step can use a different model.
+
+step_models:
+  BootstrapAgent:
+    model_name: "glm-5"
+    max_tokens: 16384
+    temperature: 0.8
+  WorkdayAgent:
+    model_name: "glm-5"
+    max_tokens: 16384
+    temperature: 0.9
+  TaskMinerAgent:
+    model_name: "glm-5"
+    max_tokens: 16384
+    temperature: 0.7
+
+# Generation knobs (see apex/graph/gen_world_pipeline.py:GenConfig).
+generation:
+  workday_rounds: 5
+  tasks_per_round: 3
+  min_chain_length: 8
+  min_apps_used: 2
+  workday_min_mutations: 6
+  workday_max_mutations: 14
+  enable_repair: true
+
+processing:
+  max_workers: 4
+  max_personas: 200          # cap on persona inputs to process this run
+
+paths:
+  persona_file: "configs/persona_5K.jsonl"
+  output_root: "outputs/data"
+  already_processed_path: "outputs/data/_processed.jsonl"
+
+api_configs:
+  "qwen3-235b-a22b-instruct-2507":
+    api_base: "ADDRESS_bailian"
+    api_key_env: "API_KEY_bailian"
+  "qwen3-max":
+    api_base: "ADDRESS_bailian"
+    api_key_env: "API_KEY_bailian"
+  "deepseek-v3.2":
+    api_base: "ADDRESS_bailian"
+    api_key_env: "API_KEY_bailian"
+  "glm-5":
+    api_base: "ADDRESS_bailian"
+    api_key_env: "API_KEY_bailian"
+  "Local":
+    api_base: "http://0.0.0.0:8000/v1"
+    api_key_env: "EMPTY"

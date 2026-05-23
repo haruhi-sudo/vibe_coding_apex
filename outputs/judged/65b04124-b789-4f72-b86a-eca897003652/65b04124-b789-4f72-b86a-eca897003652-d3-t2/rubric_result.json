@@ -1,0 +1,56 @@
+{
+  "persona_id": "65b04124-b789-4f72-b86a-eca897003652",
+  "task_id": "65b04124-b789-4f72-b86a-eca897003652-d3-t2",
+  "repeat_key": "",
+  "agent_task": "What is the total approved budget for the 'Know the Signs' campaign, and which budget category has the largest allocation? I need to reference this for my prep call later this week with the Medical Advisory Board.",
+  "gold_final_answer": "The total approved budget for the 'Know the Signs' campaign is $47,500. The largest budget category is Print Materials at $18,000, which includes the patient discharge checklists and educational brochures for distribution across OB-GYN clinics and community health centers. This allocation aligns with the campaign strategy's emphasis on reaching new mothers through clinical touchpoints during the postpartum period.",
+  "agent_final_answer": "The total approved budget for the 'Know the Signs' campaign is $47,000. The budget category with the largest allocation is \"Materials Development\" with $15,000 allocated for design, printing, and translation of campaign materials. This information will be important to reference during the prep call with the Medical Advisory Board regarding the campaign's financial planning and resource allocation.",
+  "rubric": [
+    {
+      "criteria": "The final answer states that the total approved budget is exactly $47,500.",
+      "verifier_id": "ver_644e9010b29343ae806e7ff8de08b60a"
+    },
+    {
+      "criteria": "The final answer identifies Print Materials as the largest budget category.",
+      "verifier_id": "ver_a04f0355d367470fb2a3f7528896828e"
+    },
+    {
+      "criteria": "The final answer specifies the Print Materials allocation as exactly $18,000.",
+      "verifier_id": "ver_07c21a30e75a4397a2e7349556868201"
+    },
+    {
+      "criteria": "The final answer mentions the Medical Advisory Board or the prep call context in relation to the budget inquiry.",
+      "verifier_id": "ver_36a0774fd4114738b15eb50840b589a8"
+    }
+  ],
+  "verdicts": [
+    {
+      "verifier_id": "ver_644e9010b29343ae806e7ff8de08b60a",
+      "criteria": "The final answer states that the total approved budget is exactly $47,500.",
+      "pass": false,
+      "rationale": "Evidence: \"The total approved budget for the 'Know the Signs' campaign is $47,000.\"; Verdict: fail because the agent states the total approved budget as $47,000, which does not match the required exact amount of $47,500."
+    },
+    {
+      "verifier_id": "ver_a04f0355d367470fb2a3f7528896828e",
+      "criteria": "The final answer identifies Print Materials as the largest budget category.",
+      "pass": false,
+      "rationale": "Evidence: \"The budget category with the largest allocation is \\\"Materials Development\\\" with $15,000 allocated for design, printing, and translation of campaign materials.\"; Verdict: fail because the agent identifies \"Materials Development\" as the largest category instead of \"Print Materials\"."
+    },
+    {
+      "verifier_id": "ver_07c21a30e75a4397a2e7349556868201",
+      "criteria": "The final answer specifies the Print Materials allocation as exactly $18,000.",
+      "pass": false,
+      "rationale": "Evidence: \"The budget category with the largest allocation is \\\"Materials Development\\\" with $15,000 allocated for design, printing, and translation of campaign materials.\"; Verdict: fail because the agent specifies the allocation as $15,000, not the correct amount of $18,000 for Print Materials."
+    },
+    {
+      "verifier_id": "ver_36a0774fd4114738b15eb50840b589a8",
+      "criteria": "The final answer mentions the Medical Advisory Board or the prep call context in relation to the budget inquiry.",
+      "pass": true,
+      "rationale": "Evidence: \"This information will be important to reference during the prep call with the Medical Advisory Board regarding the campaign's financial planning and resource allocation.\"; Verdict: pass because the agent explicitly mentions the prep call with the Medical Advisory Board in relation to the budget inquiry."
+    }
+  ],
+  "pass_count": 1,
+  "total_count": 4,
+  "reward": 0.25,
+  "verdict": "FAIL"
+}

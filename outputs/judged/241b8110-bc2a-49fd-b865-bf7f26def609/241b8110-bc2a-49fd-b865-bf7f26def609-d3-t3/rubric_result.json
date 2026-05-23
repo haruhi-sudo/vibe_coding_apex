@@ -1,0 +1,66 @@
+{
+  "persona_id": "241b8110-bc2a-49fd-b865-bf7f26def609",
+  "task_id": "241b8110-bc2a-49fd-b865-bf7f26def609-d3-t3",
+  "repeat_key": "",
+  "agent_task": "I need to prepare for Friday's budget committee meeting. Can you find the meeting in my calendar and tell me when it is, then look through my sent emails to count how many are specifically about the budget or funding proposal, and finally check the athletics-funding folder to see what documents and spreadsheets we have there? I want to know the total count of budget-related emails, the document title and section count, and how many spreadsheets we have.",
+  "gold_final_answer": "The Budget Committee Meeting - Athletics Funding Proposal is scheduled for Friday, February 14, 2025. You have sent 4 emails specifically about the budget or funding proposal: 'Budget Proposal Draft - Need Your Review Before Friday Meeting', 'Re: Budget Proposal Draft - Updated Section', 'Athletics Funding Proposal for Budget Committee Review', and 'Funding Proposal Status Update - Ready for Friday Meeting'. In the athletics-funding folder, there is 1 document titled 'Athletics Funding Proposal 2025-2026' with 4 sections, and 2 spreadsheets: 'Basketball Program Budget Tracker 2024-2025' with 36 cells and 'Hoops for Hope Tournament Budget' with 30 cells.",
+  "agent_final_answer": "The budget committee meeting is on Friday, February 14, 2025, at 2:30 PM. You have sent 4 budget-related emails, have 1 funding proposal document with 4 sections, and 2 spreadsheets in the athletics-funding folder.",
+  "rubric": [
+    {
+      "criteria": "The final answer states the meeting date as February 14, 2025.",
+      "verifier_id": "ver_001"
+    },
+    {
+      "criteria": "The final answer states there are exactly 4 budget-related emails.",
+      "verifier_id": "ver_002"
+    },
+    {
+      "criteria": "The final answer states there is 1 document in the athletics-funding folder.",
+      "verifier_id": "ver_003"
+    },
+    {
+      "criteria": "The final answer states the document has 4 sections.",
+      "verifier_id": "ver_004"
+    },
+    {
+      "criteria": "The final answer states there are 2 spreadsheets in the athletics-funding folder.",
+      "verifier_id": "ver_005"
+    }
+  ],
+  "verdicts": [
+    {
+      "verifier_id": "ver_001",
+      "criteria": "The final answer states the meeting date as February 14, 2025.",
+      "pass": true,
+      "rationale": "Evidence: \"The budget committee meeting is on Friday, February 14, 2025\"; Verdict: pass because the agent_final_answer explicitly states the correct meeting date as February 14, 2025, which matches the criterion."
+    },
+    {
+      "verifier_id": "ver_002",
+      "criteria": "The final answer states there are exactly 4 budget-related emails.",
+      "pass": true,
+      "rationale": "Evidence: \"You have sent 4 budget-related emails\"; Verdict: pass because the agent_final_answer specifies the exact count of 4 budget-related emails, satisfying the criterion."
+    },
+    {
+      "verifier_id": "ver_003",
+      "criteria": "The final answer states there is 1 document in the athletics-funding folder.",
+      "pass": true,
+      "rationale": "Evidence: \"have 1 funding proposal document\"; Verdict: pass because the agent_final_answer confirms there is 1 document in the athletics-funding folder, matching the criterion."
+    },
+    {
+      "verifier_id": "ver_004",
+      "criteria": "The final answer states the document has 4 sections.",
+      "pass": true,
+      "rationale": "Evidence: \"with 4 sections\"; Verdict: pass because the agent_final_answer clearly states the document has 4 sections, fulfilling the requirement."
+    },
+    {
+      "verifier_id": "ver_005",
+      "criteria": "The final answer states there are 2 spreadsheets in the athletics-funding folder.",
+      "pass": true,
+      "rationale": "Evidence: \"and 2 spreadsheets in the athletics-funding folder\"; Verdict: pass because the agent_final_answer correctly reports the presence of exactly 2 spreadsheets in the specified folder."
+    }
+  ],
+  "pass_count": 5,
+  "total_count": 5,
+  "reward": 1.0,
+  "verdict": "PASS"
+}

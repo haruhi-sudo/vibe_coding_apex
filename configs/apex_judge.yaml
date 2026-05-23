@@ -1,0 +1,33 @@
+# APEX LLM judge config
+
+step_models:
+  JudgeAgent:
+    model_name: "qwen3-235b-a22b-instruct-2507"
+    max_tokens: 4096
+    temperature: 0.0
+
+processing:
+  max_workers: 8
+  max_solves: 100000
+
+judge:
+  mode: "batch"              # "batch" or "per_criterion"
+
+paths:
+  solves_dir: "outputs/solves"
+  output_root: "outputs/judged"
+  already_processed_path: "outputs/judged/_processed.jsonl"
+
+api_configs:
+  "qwen3-235b-a22b-instruct-2507":
+    api_base: "ADDRESS_bailian"
+    api_key_env: "API_KEY_bailian"
+  "deepseek-v3.2":
+    api_base: "ADDRESS_bailian"
+    api_key_env: "API_KEY_bailian"
+  "glm-5":
+    api_base: "ADDRESS_bailian"
+    api_key_env: "API_KEY_bailian"
+  "Local":
+    api_base: "http://0.0.0.0:8000/v1"
+    api_key_env: "EMPTY"

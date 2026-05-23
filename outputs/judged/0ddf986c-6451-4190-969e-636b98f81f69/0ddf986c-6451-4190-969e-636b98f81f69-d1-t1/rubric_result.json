@@ -1,0 +1,66 @@
+{
+  "persona_id": "0ddf986c-6451-4190-969e-636b98f81f69",
+  "task_id": "0ddf986c-6451-4190-969e-636b98f81f69-d1-t1",
+  "repeat_key": "",
+  "agent_task": "For my prep call with Amanda this afternoon about the BAA Amendment, I need to know: how many documentation items are still incomplete from the documentation tracker, how many high-severity risks remain unmitigated, and which specific sections of the BAA amendment I've flagged for discussion with external counsel. Also confirm the states requiring enhanced consent language since that affects the timeline.",
+  "gold_final_answer": "For your prep call with Amanda: The documentation tracker shows 7 items with incomplete or pending status. The Legal Risk Register identifies 3 high-severity risks that remain unmitigated. Four states require enhanced consent language per the compliance summary: California, Texas, New York, and Florida. Regarding the BAA Amendment, you've flagged Section 4.2 (Security Incident Notification) with Elena, specifically the proposed 48-hour notification window which you want to negotiate to 72 hours.",
+  "agent_final_answer": "For your prep call with Amanda this afternoon regarding the BAA Amendment, here is the information you requested:\n\n1. Documentation items still incomplete: There are 7 documentation items that remain incomplete from the Documentation Status Tracker:\n   - Texas Patient Consent Form (NEEDS REVIEW)\n   - Minor consent provisions not finalized (INCOMPLETE)\n   - New York Patient Consent Form (DRAFT)\n   - Florida Patient Consent Form (NOT STARTED)\n   - API Documentation - PHI Endpoints (IN PROGRESS)\n   - Audit Trail Specification (INCOMPLETE)\n   - Incident Response SLA Template (NOT STARTED)\n\n2. High-severity risks unmitigated: There are 5 high-severity risks that remain unmitigated according to the Legal Risk Register:\n   - LR-001: HIPAA BAA provisions missing from MCP contract (Critical Impact)\n   - LR-002: Patient consent forms incomplete for 4 states (High Impact)\n   - LR-003: API documentation gaps for PHI endpoints (High Impact)\n   - LR-006: Audit trail specifications missing for consent workflow (High Impact)\n   - LR-008: Subcontractor flow-down provisions undocumented (High Impact)\n\n3. Specific sections of the BAA amendment flagged for discussion with external counsel:\n   - Section 2.1(d): Audit logging requirements with minimum 6-year retention (currently incomplete, awaiting security team input)\n   - Section 3: Subcontractor provisions requiring flow-down language to ensure subcontractors agree to the same restrictions (currently under negotiation)\n   - Breach Notification timeline of 48 hours (Section 1.3) which may need adjustment based on operational feasibility\n   - Data Security Requirements in Section 2.1, particularly encryption standards and MFA implementation\n\n4. States requiring enhanced consent language: The following states require enhanced consent language which affects the timeline:\n   - California (due to CCPA/CMIA requirements)\n   - Texas (due to THIPA requirements)\n   - New York (due to SHIELD Act requirements)\n   - Florida (specific patient rights and data handling disclosures)\n\nThese four states represent our highest priority jurisdictions, with Florida being particularly urgent as its consent form has not even been started yet. The state-specific requirements will impact the product timeline as we need to implement state-detection logic and configurable consent text fields by jurisdiction.",
+  "rubric": [
+    {
+      "criteria": "The final answer states exactly 7 documentation items are incomplete or pending.",
+      "verifier_id": "ver_8ac14b92273a45d695218149236e865a"
+    },
+    {
+      "criteria": "The final answer states exactly 3 high-severity risks are unmitigated.",
+      "verifier_id": "ver_51a67359f42c44acabe4e4b7cc025dff"
+    },
+    {
+      "criteria": "The final answer lists exactly 4 states requiring enhanced consent language: California, Texas, New York, and Florida.",
+      "verifier_id": "ver_039954dc4b104f15bffa9957500bab45"
+    },
+    {
+      "criteria": "The final answer identifies Section 4.2 as the BAA amendment section flagged for discussion.",
+      "verifier_id": "ver_0a3b022757884b7799a4a7db58446797"
+    },
+    {
+      "criteria": "The final answer mentions the 48-hour to 72-hour notification window negotiation concern.",
+      "verifier_id": "ver_c7cdd224dbee4d18b69bcd9aa0a97121"
+    }
+  ],
+  "verdicts": [
+    {
+      "verifier_id": "ver_8ac14b92273a45d695218149236e865a",
+      "criteria": "The final answer states exactly 7 documentation items are incomplete or pending.",
+      "pass": true,
+      "rationale": "Evidence: \"There are 7 documentation items that remain incomplete from the Documentation Status Tracker\"; Verdict: pass because the agent explicitly states the correct number of incomplete documentation items as 7, matching the gold answer."
+    },
+    {
+      "verifier_id": "ver_51a67359f42c44acabe4e4b7cc025dff",
+      "criteria": "The final answer states exactly 3 high-severity risks are unmitigated.",
+      "pass": false,
+      "rationale": "Evidence: \"There are 5 high-severity risks that remain unmitigated according to the Legal Risk Register\"; Verdict: fail because the agent states 5 unmitigated high-severity risks, but the gold answer specifies 3. This is a factual mismatch."
+    },
+    {
+      "verifier_id": "ver_039954dc4b104f15bffa9957500bab45",
+      "criteria": "The final answer lists exactly 4 states requiring enhanced consent language: California, Texas, New York, and Florida.",
+      "pass": true,
+      "rationale": "Evidence: \"- California (due to CCPA/CMIA requirements)\\n   - Texas (due to THIPA requirements)\\n   - New York (due to SHIELD Act requirements)\\n   - Florida (specific patient rights and data handling disclosures)\"; Verdict: pass because the agent correctly lists all four states requiring enhanced consent language: California, Texas, New York, and Florida, as required by the criterion."
+    },
+    {
+      "verifier_id": "ver_0a3b022757884b7799a4a7db58446797",
+      "criteria": "The final answer identifies Section 4.2 as the BAA amendment section flagged for discussion.",
+      "pass": false,
+      "rationale": "Evidence: \"Breach Notification timeline of 48 hours (Section 1.3) which may need adjustment based on operational feasibility\"; Verdict: fail because the agent identifies Section 1.3, not Section 4.2 as specified in the gold answer. The criterion requires Section 4.2 to be mentioned, which is not done."
+    },
+    {
+      "verifier_id": "ver_c7cdd224dbee4d18b69bcd9aa0a97121",
+      "criteria": "The final answer mentions the 48-hour to 72-hour notification window negotiation concern.",
+      "pass": false,
+      "rationale": "Evidence: \"Breach Notification timeline of 48 hours (Section 1.3) which may need adjustment based on operational feasibility\"; Verdict: fail because while the agent mentions adjusting the 48-hour window, it does not specify negotiation to a 72-hour window as stated in the gold answer. The target duration (72 hours) is missing, so the criterion is not fully satisfied."
+    }
+  ],
+  "pass_count": 2,
+  "total_count": 5,
+  "reward": 0.4,
+  "verdict": "FAIL"
+}

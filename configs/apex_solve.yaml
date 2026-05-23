@@ -1,0 +1,37 @@
+# APEX agent solver config (no mock_user, no policy)
+
+step_models:
+  SolveAgent:
+    model_name: "qwen3-235b-a22b-instruct-2507"
+    max_tokens: 12288
+    temperature: 0.7
+
+processing:
+  max_workers: 6
+  max_tasks: 10000
+  repeat_times: 1            # how many times to solve each task
+
+solve:
+  max_steps: 120
+
+paths:
+  tasks_dir: "outputs/data"   # walks all <persona>/tasks.jsonl
+  output_root: "outputs/solves"
+  already_processed_path: "outputs/solves/_processed.jsonl"
+
+api_configs:
+  "qwen3-235b-a22b-instruct-2507":
+    api_base: "ADDRESS_bailian"
+    api_key_env: "API_KEY_bailian"
+  "qwen3-max":
+    api_base: "ADDRESS_bailian"
+    api_key_env: "API_KEY_bailian"
+  "deepseek-v3.2":
+    api_base: "ADDRESS_bailian"
+    api_key_env: "API_KEY_bailian"
+  "glm-5":
+    api_base: "ADDRESS_bailian"
+    api_key_env: "API_KEY_bailian"
+  "Local":
+    api_base: "http://0.0.0.0:8000/v1"
+    api_key_env: "EMPTY"

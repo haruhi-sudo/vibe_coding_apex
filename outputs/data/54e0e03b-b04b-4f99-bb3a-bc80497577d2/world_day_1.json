@@ -1,0 +1,350 @@
+{
+  "file_system": {
+    "files": {
+      "/projects/elsalvador_2024_assessment/draft_report.md": {
+        "content": "# El Salvador Political Risk Assessment: Post-2024 Elections\n## Cascada Strategic Advisory - Confidential\n\n**Report Date:** January 2025\n**Lead Analyst:** Dr. Adrián Mendoza\n**Classification:** Client Confidential\n\n---\n\n## Executive Summary\n\nThe February 4, 2024 elections marked a watershed moment in El Salvador's democratic trajectory. President Nayib Bukele's Nuevas Ideas party secured an unprecedented legislative supermajority, capturing 54 of 60 seats in the Legislative Assembly and winning 90% of municipal races. This consolidation of power presents both opportunities and significant risks for international investors.\n\n### Key Findings\n\n1. **Governance Consolidation:** The supermajority enables constitutional reforms without opposition, potentially including indefinite re-election provisions.\n\n2. **Security Gains vs. Democratic Backsliding:** While homicide rates have dropped to historic lows (2.4 per 100,000 in 2024), the extended state of exception raises human rights concerns that may trigger ESG-related investment barriers.\n\n3. **Bitcoin Policy Uncertainty:** Despite scaling back the Bitcoin Law for IMF negotiations, the administration maintains pro-crypto positioning. IMF deal prospects remain uncertain as of January 2025.\n\n4. **Fiscal Pressures:** Debt-to-GDP ratio at 84.2% with significant 2025-2026 bond maturities. The government's ability to meet obligations without restructuring depends heavily on IMF agreement.\n\n### Risk Rating: MODERATE-HIGH (6.5/10)\n\n---\n\n## Section 1: Electoral Landscape Analysis\n\n*[Content in development - see attached polling data]*\n\n## Section 2: Governance and Institutional Framework\n\n*[Drafting in progress]*\n\n## Section 3: Economic Policy Environment\n\n*[Drafting in progress]*\n\n## Section 4: Security Situation Assessment\n\n*[Drafting in progress]*\n\n## Section 5: Investment Climate Implications\n\n*[Drafting in progress]*\n\n---\n\n**Next Steps:**\n- Complete Section 2 governance analysis by Jan 18\n- Incorporate Roberto's municipal governance field notes\n- Schedule client briefing for Jan 22\n- Final review with Margaret before submission",
+        "size": 2104,
+        "created_at": "2026-05-23T01:54:18",
+        "modified_at": "2026-05-23T01:54:18",
+        "mime": "text/markdown"
+      },
+      "/projects/elsalvador_2024_assessment/data/election_results_2024.csv": {
+        "content": "department,municipality,nuevas_ideas_votes,nuevas_ideas_pct,arena_votes,arena_pct,fmln_votes,fmln_pct,total_votes,turnout_pct\nSan Salvador,SS Centro,45892,0.89,3245,0.06,1892,0.04,51562,0.67\nSan Salvador,Soyapango,67234,0.91,2891,0.04,2103,0.03,73821,0.71\nSan Salvador,Apopa,34521,0.88,4102,0.11,1223,0.03,39102,0.64\nSanta Ana,Sta Ana Centro,28456,0.84,3892,0.12,987,0.03,33890,0.61\nSanta Ana,Chalchuapa,19345,0.86,2456,0.11,567,0.03,22478,0.58\nSan Miguel,SM Centro,31234,0.82,5678,0.15,1023,0.03,38012,0.59\nSan Miguel,Usulután,18456,0.79,4012,0.17,876,0.04,23289,0.55\nLa Libertad,Santa Tecla,52341,0.87,4567,0.08,2134,0.04,60123,0.69\nLa Libertad,Antiguo Cuscatlán,38765,0.85,4234,0.09,1789,0.04,45567,0.66\nLa Libertad,Colón,21345,0.83,3123,0.12,987,0.04,25678,0.61\nCuscatlán,Cojutepeque,15678,0.81,2456,0.13,876,0.05,19345,0.57\nCuscatlán,Santa Cruz Michapa,8934,0.84,1023,0.10,456,0.04,10623,0.54\nLa Paz,Zacatecoluca,18234,0.80,3123,0.14,876,0.04,22821,0.56\nLa Paz,San Luis Talpa,9456,0.82,1456,0.13,423,0.04,11534,0.52\nSonsonate,Sonsonate Centro,21345,0.79,4123,0.15,1023,0.04,27012,0.55\nSonsonate,Acajutla,12345,0.77,2890,0.18,678,0.04,16023,0.51\nAhuachapan,Ahuachapan Centro,14567,0.78,3023,0.16,789,0.04,18678,0.53\nAhuachapan,Atiquizaya,8234,0.80,1456,0.14,423,0.04,10345,0.56",
+        "size": 1281,
+        "created_at": "2026-05-23T01:54:18",
+        "modified_at": "2026-05-23T01:54:18",
+        "mime": "text/csv"
+      },
+      "/projects/elsalvador_2024_assessment/field_notes_jan2025.txt": {
+        "content": "FIELD NOTES - El Salvador Political Assessment\nObserver: Roberto Hernández, Local Consultant\nDates: January 8-14, 2025\n\n---\n\nJANUARY 8, 2025 - SAN SALVADOR\n\nMet with contacts at Ministerio de Hacienda. Off-record indications suggest IMF negotiations are \"advancing positively\" but structural reform demands remain contentious. Key sticking points:\n- Public sector wage bill reduction\n- Pension system modifications\n- Bitcoin Law modifications (already partially addressed)\n\nEvening: Observed political rally in Plaza Morazán. Estimated 3,000-4,000 attendees. Notable absence of opposition counter-protests - consistent with reports of opposition demoralization.\n\nJANUARY 9, 2025 - LEGISLATIVE ASSEMBLY\n\nAttended session as observer. Security measures significantly increased since 2024. Assembly approved modifications to Procurement Law (Ley de Adquisiciones) reducing transparency requirements for \"strategic projects.\" International observers expressed concerns privately.\n\nConversation with Assembly staff (source protected): Constitutional reform package expected in Q1 2025. May include:\n- Judicial council restructuring\n- Electoral system modifications\n- Potential presidential term limit changes\n\nJANUARY 10, 2025 - SANTA ANA\n\nTraveled to western region. Met with ANEP (business association) local chapter. Business sentiment:\n- Positive on security improvements\n- Concerned about rule of law predictability\n- Mixed views on bitcoin - some businesses report customer adoption challenges persist\n\nLocal mayor (Nuevas Ideas) declined interview request. Staff cited \"scheduling constraints.\"\n\nJANUARY 11, 2025 - SOYAPANGO\n\nVisited community leaders in formerly high-crime neighborhoods. Consistent narrative: dramatic security improvement, but concerns about:\n- Indefinite detentions without charge\n- Reports of extortion by some security forces\n- Youth recruitment into gangs declining but not eliminated\n\nImportant nuance: Support for security policies high even among those with detained relatives. \"We can finally walk at night\" sentiment widespread.\n\nJANUARY 12, 2025 - US EMBASSY CONTEXT\n\nBackground conversations with diplomatic community (sources protected):\n- State Department concerns about democratic backsliding\n- USAID programs under review\n- No indication of sanctions imminent, but human rights report (March 2025) could be critical\n\nJANUARY 13, 2025 - ECONOMIC INDICATORS\n\nCollected data from Banco Central:\n- Remittances 2024: $8.2B (7.3% YoY increase)\n- FDI 2024: $412M (down from $578M in 2023)\n- Inflation: 2.1% (controlled)\n- GDP Growth: 2.8% (below regional average)\n\nBond markets: 2027 bonds trading at 78 cents on dollar. Some investor optimism about IMF resolution.\n\nJANUARY 14, 2025 - DEPARTURE\n\nOverall assessment: Security gains are genuine and popular. Democratic institutional concerns are equally genuine but not currently affecting investment climate materially. The question is sustainability - what happens if security gains reverse without institutional checks?\n\nKey risk: Over-concentration of power creates single-point-of-failure governance model. Bukele's health, political missteps, or external shocks could create instability with no institutional cushion.\n\n---\n\nTransmitted to Dr. Mendoza via encrypted channel.\nRecommend follow-up call January 16.",
+        "size": 3295,
+        "created_at": "2026-05-23T01:54:18",
+        "modified_at": "2026-05-23T01:54:18",
+        "mime": "text/plain"
+      }
+    }
+  },
+  "email": {
+    "next_id": 6,
+    "next_thread_id": 6,
+    "user_email": "self@company.com",
+    "messages": [
+      {
+        "id": "msg_000001",
+        "folder": "sent",
+        "from": "self@company.com",
+        "to": [
+          "d.okonkwo@horizoncapital.com"
+        ],
+        "cc": [
+          "margaret.chen@cascada-advisory.com"
+        ],
+        "subject": "El Salvador Assessment - Progress Update and Jan 22 Briefing",
+        "body": "Dear David,\n\nI hope this message finds you well. I wanted to provide a brief update on our ongoing political risk assessment for El Salvador.\n\nOur analysis is progressing on schedule. Roberto Hernández, our San Salvador-based consultant, has just returned from a week of field research and we're incorporating his findings into the draft report. His observations on the ground reinforce our preliminary assessment while adding important nuance around the security situation and local business sentiment.\n\nKey developments since our last update:\n- IMF negotiations appear to be advancing, with structural reform discussions ongoing\n- The Legislative Assembly approved modifications to procurement transparency requirements\n- Bond markets showing modest optimism, with 2027 issues trading at 78 cents\n\nWe've tentatively scheduled a comprehensive briefing for January 22nd at 14:00 EST. Would this timing work for you and your team? I can adjust if needed.\n\nThe full written assessment will be delivered by January 25th, ahead of your February investment committee meeting.\n\nPlease let me know if you have any immediate questions or concerns.\n\nBest regards,\nDr. Adrián Mendoza\nSenior Political Analyst\nCascada Strategic Advisory\n\nTel: +1 (202) 555-0147\nEmail: a.mendoza@cascada-advisory.com",
+        "attachments": [],
+        "timestamp": "2026-05-23T01:54:18",
+        "thread_id": "thr_000001",
+        "read": true
+      },
+      {
+        "id": "msg_000002",
+        "folder": "sent",
+        "from": "self@company.com",
+        "to": [
+          "sofia.vargas@cascada-advisory.com"
+        ],
+        "cc": [],
+        "subject": "RE: Data compilation for El Salvador assessment",
+        "body": "Sofia,\n\nThank you for pulling together the economic indicators. The figures look good - I've incorporated them into the draft.\n\nA few additional requests:\n\n1. Can you cross-reference the FDI decline against sector-specific data? I want to understand if the drop is concentrated in specific industries or broad-based.\n\n2. Please prepare a comparison table showing El Salvador's risk metrics against regional peers (Costa Rica, Panama, Guatemala, Honduras). Include:\n   - Credit ratings (Moody's, S&P, Fitch)\n   - Bond spreads\n   - World Bank governance indicators\n   - Freedom House scores\n\n3. Roberto mentioned the constitutional reform package expected in Q1. Can you set up alerts for any Assembly announcements on this? Spanish-language sources are fine.\n\nI'll need the regional comparison by Thursday for inclusion in the client draft.\n\nThanks for your support on this project.\n\nBest,\nAdrián\n\nDr. Adrián Mendoza\nSenior Political Analyst\nCascada Strategic Advisory",
+        "attachments": [],
+        "timestamp": "2026-05-23T01:54:18",
+        "thread_id": "thr_000002",
+        "read": true
+      },
+      {
+        "id": "msg_000003",
+        "folder": "sent",
+        "from": "self@company.com",
+        "to": [
+          "r.hernandez@cascada-sv.com"
+        ],
+        "cc": [],
+        "subject": "Prep for Tomorrow's Debrief Call - Key Questions",
+        "body": "Hi Roberto,\n\nLooking forward to our 9am call tomorrow. I've reviewed your January field notes and would like to focus on several areas:\n\n1. Security sector reforms - Any updates on the National Civil Police restructuring mentioned in your notes?\n2. Bitcoin Law enforcement - Have you observed any changes in government posture since the IMF discussions?\n3. Foreign investor sentiment - Any new signals from the business community?\n\nIf you have any additional data or clarifications ready, please feel free to share beforehand.\n\nBest,\n[Senior Political Analyst]",
+        "attachments": [],
+        "timestamp": "2026-05-23T01:55:13",
+        "thread_id": "thr_000003",
+        "read": true
+      },
+      {
+        "id": "msg_000004",
+        "folder": "sent",
+        "from": "self@company.com",
+        "to": [
+          "sofia.vargas@cascada-advisory.com"
+        ],
+        "cc": [],
+        "subject": "El Salvador Assessment - Data Verification Request",
+        "body": "Hi Sofia,\n\nCould you please verify the following data points in preparation for our Jan 20 team review:\n\n1. Cross-check the election_results_2024.csv file against the TSE official tallies for legislative assembly seat distribution\n2. Update the Regional Comparison sheet (sht_000002) with latest IMF growth projections for El Salvador, Guatemala, and Honduras\n3. Pull recent Fitch and Moody's sovereign rating updates\n\nLet me know if you need any clarifications. Target completion by EOD Friday would be ideal.\n\nThanks,\n[Senior Political Analyst]",
+        "attachments": [],
+        "timestamp": "2026-05-23T01:55:13",
+        "thread_id": "thr_000004",
+        "read": true
+      },
+      {
+        "id": "msg_000005",
+        "folder": "sent",
+        "from": "self@company.com",
+        "to": [
+          "margaret.chen@cascada-advisory.com"
+        ],
+        "cc": [],
+        "subject": "El Salvador Assessment - Progress Update",
+        "body": "Margaret,\n\nQuick update ahead of next week's team review:\n\n- Draft report progressing; added preliminary bitcoin policy analysis today\n- Field notes reviewed; debrief with Roberto scheduled for tomorrow 9am\n- Sofia is verifying election data and updating regional comparisons\n- Risk matrix updated with initial governance scores\n\nOn track for client briefing on Jan 22. Will flag any concerns after tomorrow's call.\n\nBest,\n[Senior Political Analyst]",
+        "attachments": [],
+        "timestamp": "2026-05-23T01:55:13",
+        "thread_id": "thr_000005",
+        "read": true
+      }
+    ]
+  },
+  "calendar": {
+    "next_id": 4,
+    "events": [
+      {
+        "id": "evt_000001",
+        "title": "Horizon Capital - El Salvador Assessment Briefing",
+        "start": "2025-01-22T14:00:00",
+        "end": "2025-01-22T15:30:00",
+        "description": "Client briefing on El Salvador post-election political risk assessment.\n\nAgenda:\n1. Executive Summary Presentation (20 min)\n2. Security Situation Deep Dive (15 min)\n3. Economic & Fiscal Analysis (15 min)\n4. Investment Climate Implications (15 min)\n5. Q&A (25 min)\n\nAttendees:\n- David Okonkwo (Horizon Capital)\n- Horizon Capital Investment Committee members\n- Margaret Chen (Cascada)\n- Adrián Mendoza (Cascada)\n\nPreparation: Finalize draft report by Jan 21. Prepare slide deck.\n\nCall-in: Zoom meeting link to be provided.",
+        "location": "Virtual - Zoom",
+        "attendees": [
+          "d.okonkwo@horizoncapital.com",
+          "margaret.chen@cascada-advisory.com"
+        ],
+        "organizer": "self@company.com"
+      },
+      {
+        "id": "evt_000002",
+        "title": "Team Review - El Salvador Assessment Draft",
+        "start": "2025-01-20T10:00:00",
+        "end": "2025-01-20T11:30:00",
+        "description": "Internal review of draft political risk assessment for El Salvador.\n\nReview team:\n- Margaret Chen (Director of Research)\n- Adrián Mendoza (Lead Analyst)\n- Sofia Vargas (Junior Analyst)\n\nMaterials to review:\n- Draft report (v0.8)\n- Field notes from Roberto\n- Data sheets\n- Risk matrix\n\nGoal: Finalize content before client briefing on Jan 22.",
+        "location": "Conference Room B / Teams call",
+        "attendees": [
+          "margaret.chen@cascada-advisory.com",
+          "sofia.vargas@cascada-advisory.com"
+        ],
+        "organizer": "self@company.com"
+      },
+      {
+        "id": "evt_000003",
+        "title": "Call with Roberto Hernández - Field Notes Debrief",
+        "start": "2025-01-16T09:00:00",
+        "end": "2025-01-16T10:00:00",
+        "description": "Follow-up call with Roberto to discuss his January 8-14 field research findings.\n\nKey topics to cover:\n- IMF negotiation dynamics (off-record insights)\n- Constitutional reform expectations\n- Security situation ground truth\n- Business community sentiment\n- Recommendations for final report\n\nCall Roberto at: +503 7XXX-XXXX\nBackup: Signal",
+        "location": "",
+        "attendees": [],
+        "organizer": "self@company.com"
+      }
+    ]
+  },
+  "docs": {
+    "next_id": 3,
+    "documents": {
+      "doc_000001": {
+        "id": "doc_000001",
+        "title": "El Salvador Country Brief - January 2025",
+        "folder": "/projects/elsalvador_2024_assessment/briefings",
+        "sections": [
+          {
+            "id": "sec_1",
+            "heading": "Political Overview",
+            "body": "President Nayib Bukele, first elected in 2019 and re-elected in February 2024, governs with an unprecedented legislative supermajority. His Nuevas Ideas party controls 54 of 60 Legislative Assembly seats and 90% of municipalities following the 2024 elections.\n\nBukele's governance model combines aggressive security policies with populist social programs and a distinctive digital-forward communications strategy. His approval ratings consistently exceed 80%, making him among the most popular leaders in the Western Hemisphere.\n\nThe 2024 elections were conducted without major irregularities according to international observers, though concerns persist about campaign finance transparency and the use of state resources for electoral purposes.\n\nConstitutional term limits remain contested. The Constitutional Chamber's 2021 ruling allowing immediate re-election was criticized by international legal scholars but has not been successfully challenged. Further constitutional reforms are expected in 2025."
+          },
+          {
+            "id": "sec_2",
+            "heading": "Security Situation",
+            "body": "El Salvador's homicide rate has fallen from 103 per 100,000 in 2015 to 2.4 per 100,000 in 2024—one of the lowest in Latin America. This dramatic improvement is attributed to the government's gang crackdown initiated in March 2022 under a state of exception.\n\nAs of January 2025, the state of exception remains in effect. Over 75,000 individuals have been arrested, with approximately 7% later released due to lack of evidence. Human rights organizations have documented due process violations, prison overcrowding, and deaths in custody.\n\nThe security gains are popular domestically but have drawn criticism from international human rights bodies, the U.S. State Department, and the European Parliament. ESG-focused investors should note these concerns may affect portfolio compliance.\n\nKey risk: Security gains depend heavily on sustained enforcement. Any relaxation could allow gang regrouping. Long-term sustainability without institutional reforms remains uncertain."
+          },
+          {
+            "id": "sec_3",
+            "heading": "Economic Environment",
+            "body": "El Salvador's economy faces mixed conditions:\n\n**Growth:** GDP growth of 2.8% in 2024, below the regional average of 3.4%. Growth constrained by tight fiscal policy and investment uncertainty.\n\n**Inflation:** Controlled at 2.1%, among the lowest in Central America.\n\n**Remittances:** Remains critical at $8.2 billion (24% of GDP), growing 7.3% YoY.\n\n**FDI:** Declined to $412 million in 2024 from $578 million in 2023, reflecting investor caution.\n\n**Fiscal Position:** Debt-to-GDP at 84.2%. Eurobond maturities: $800M in 2027, $600M in 2032. IMF agreement critical for market access.\n\n**Bitcoin Policy:** The 2021 Bitcoin Law has been effectively modified to make acceptance voluntary, addressing a key IMF concern. Government holdings remain but are not actively managed as reserves."
+          },
+          {
+            "id": "sec_4",
+            "heading": "Key Stakeholders",
+            "body": "**Executive Branch:** President Bukele maintains centralized decision-making. Key advisors include his brother Karim Bukele (Director of Municipal Works) and Security Minister Gustavo Villatoro.\n\n**Legislative Assembly:** Nuevas Ideas supermajority enables constitutional reforms. Opposition (ARENA, FMLN) largely marginalized.\n\n**Judiciary:** Constitutional Chamber aligned with executive. Judicial independence concerns noted by international observers.\n\n**Business Community:** ANEP (National Association of Private Enterprise) generally supportive of security policies but concerned about rule of law predictability.\n\n**International Partners:**\n- United States: Security cooperation continues; democracy concerns voiced but no sanctions\n- China: Growing relationship; infrastructure and trade discussions ongoing\n- IMF: Negotiations for $1.3B program ongoing as of January 2025"
+          },
+          {
+            "id": "sec_5",
+            "heading": "Bitcoin Policy Trajectory Analysis",
+            "body": "Following the February 2024 elections, the government's commitment to Bitcoin as legal tender appears to be softening amid IMF negotiations. Key indicators suggest a pragmatic recalibration rather than outright reversal:\n\n- Voluntary adoption metrics remain low among SMEs (estimated 15-20%)\n- Government-backed Bitcoin infrastructure investments have slowed\n- IMF dialogue has introduced conditionalities that may reshape the policy framework\n\nRisk Implications: Medium-term policy uncertainty for investors in fintech and remittance sectors. Volatility exposure remains a concern for treasury operations of foreign firms."
+          }
+        ],
+        "created_at": "2026-05-23T01:54:18",
+        "modified_at": "2026-05-23T01:55:13"
+      },
+      "doc_000002": {
+        "id": "doc_000002",
+        "title": "Methodology Notes - El Salvador Risk Assessment",
+        "folder": "/projects/elsalvador_2024_assessment/methodology",
+        "sections": [
+          {
+            "id": "sec_1",
+            "heading": "Analytical Framework",
+            "body": "This assessment employs Cascada Strategic Advisory's proprietary Political Risk Index (PRI) methodology, incorporating both quantitative indicators and qualitative field research.\n\nThe PRI evaluates six dimensions:\n1. Political Stability (weight: 20%)\n2. Governance Quality (weight: 20%)\n3. Security Environment (weight: 15%)\n4. Economic Policy Consistency (weight: 15%)\n5. Social Cohesion (weight: 15%)\n6. External Relations (weight: 15%)\n\nEach dimension is scored 1-10 based on standardized indicators, with qualitative adjustments based on field research and expert assessment."
+          },
+          {
+            "id": "sec_2",
+            "heading": "Data Sources",
+            "body": "**Primary Sources:**\n- Field interviews with government officials, business leaders, civil society (conducted January 8-14, 2025)\n- Legislative Assembly observation\n- On-ground security assessment\n\n**Secondary Sources:**\n- World Bank Governance Indicators (2024)\n- Freedom House Freedom in the World (2024)\n- Economist Intelligence Unit Democracy Index (2024)\n- IMF Staff Reports\n- Banco Central de Reserva statistics\n- National Civil Police crime data\n- Credit rating agency reports (Moody's, S&P, Fitch)\n\n**Media Monitoring:**\n- El Diario de Hoy, La Prensa Gráfica, El Faro (local)\n- Reuters, AP, Bloomberg (international)\n- Social media sentiment analysis via proprietary tools"
+          },
+          {
+            "id": "sec_3",
+            "heading": "Limitations and Caveats",
+            "body": "1. **Access Constraints:** Some government officials declined interview requests. Opposition voices may be underrepresented due to self-censorship.\n\n2. **Data Reliability:** Official crime statistics are contested by some civil society groups. We present both official figures and independent estimates where available.\n\n3. **Rapidly Evolving Situation:** IMF negotiations and constitutional reform discussions are ongoing. Assessment reflects conditions as of January 14, 2025.\n\n4. **Source Protection:** Some sources are cited only by general description to protect confidentiality.\n\n5. **Analyst Perspective:** This assessment represents Cascada Strategic Advisory's independent analysis. It does not reflect the views of any government, client, or other entity."
+          }
+        ],
+        "created_at": "2026-05-23T01:54:18",
+        "modified_at": "2026-05-23T01:54:18"
+      }
+    }
+  },
+  "sheets": {
+    "next_id": 3,
+    "sheets": {
+      "sht_000001": {
+        "id": "sht_000001",
+        "title": "El Salvador Risk Assessment Matrix",
+        "folder": "/projects/elsalvador_2024_assessment",
+        "cells": {
+          "A1": "Risk Dimension",
+          "B1": "Score (1-10)",
+          "C1": "Trend",
+          "D1": "Key Factors",
+          "E1": "Investment Impact",
+          "A2": "Political Stability",
+          "B2": "7",
+          "C2": "Stable",
+          "D2": "Strong executive control, high approval, supermajority legislature",
+          "E2": "Low immediate instability risk; concentrated power creates succession uncertainty",
+          "A3": "Governance Quality",
+          "B3": "4",
+          "C3": "Declining",
+          "D3": "Weakened checks and balances, reduced transparency, concentrated power",
+          "E3": "Policy predictability moderate; rule of law concerns for long-term commitments",
+          "A4": "Security Environment",
+          "B4": "8",
+          "C4": "Improving",
+          "D4": "Historic low homicide rates, gang activity suppressed, state of exception ongoing",
+          "E4": "Very positive for operations; sustainability concerns persist",
+          "A5": "Economic Policy Consistency",
+          "B5": "Governance Consolidation",
+          "C5": "7.5",
+          "D5": "High concentration of executive power; legislative supermajority enables rapid policy shifts with minimal checks",
+          "E5": "Moderate risk; IMF resolution would significantly improve outlook",
+          "A6": "Social Cohesion",
+          "B6": "6",
+          "C6": "Stable",
+          "D6": "High approval for security policies, some human rights concerns internationally",
+          "E6": "Low social unrest risk currently; external ESG pressure may increase",
+          "A7": "External Relations",
+          "B7": "5",
+          "C7": "Mixed",
+          "D7": "US relationship strained but functional; China engagement growing; IMF pending",
+          "E7": "Trade access stable; financing depends on IMF outcome",
+          "A8": "OVERALL RISK SCORE",
+          "B8": "5.8",
+          "C8": "MODERATE",
+          "D8": "Weighted average of all dimensions",
+          "E8": "Suitable for risk-tolerant investors; ESG concerns require due diligence"
+        },
+        "created_at": "2026-05-23T01:54:18",
+        "modified_at": "2026-05-23T01:55:13"
+      },
+      "sht_000002": {
+        "id": "sht_000002",
+        "title": "Regional Comparison - Central America 2025",
+        "folder": "/projects/elsalvador_2024_assessment/data",
+        "cells": {
+          "A1": "Indicator",
+          "B1": "El Salvador",
+          "C1": "Costa Rica",
+          "D1": "Panama",
+          "E1": "Guatemala",
+          "F1": "Honduras",
+          "A2": "Sovereign Rating (S&P)",
+          "B2": "B-",
+          "C2": "BB-",
+          "D2": "BBB",
+          "E2": "BB",
+          "F2": "B+",
+          "A3": "Bond Spread (bps over US Treasuries)",
+          "B3": "580",
+          "C3": "310",
+          "D3": "185",
+          "E3": "290",
+          "F3": "420",
+          "A4": "GDP Growth 2024 (%)",
+          "B4": "2.8",
+          "C4": "3.2",
+          "D4": "4.1",
+          "E4": "3.5",
+          "F4": "3.0",
+          "A5": "Inflation 2024 (%)",
+          "B5": "2.1",
+          "C5": "3.8",
+          "D5": "2.9",
+          "E5": "4.2",
+          "F5": "5.1",
+          "A6": "Debt/GDP (%)",
+          "B6": "84.2",
+          "C6": "62.5",
+          "D6": "58.3",
+          "E6": "29.8",
+          "F6": "52.1",
+          "A7": "Homicide Rate (per 100k)",
+          "B7": "2.4",
+          "C7": "11.2",
+          "D7": "14.8",
+          "E7": "17.3",
+          "F7": "36.4",
+          "A8": "Freedom House Score",
+          "B8": "48/100 (Partly Free)",
+          "C8": "91/100 (Free)",
+          "D8": "61/100 (Partly Free)",
+          "E8": "51/100 (Partly Free)",
+          "F8": "44/100 (Partly Free)",
+          "A9": "WB Governance - Rule of Law",
+          "B9": "-0.45",
+          "C9": "0.52",
+          "D9": "0.18",
+          "E9": "-0.78",
+          "F9": "-0.92",
+          "A10": "WB Governance - Govt Effectiveness",
+          "B10": "-0.21",
+          "C10": "0.48",
+          "D10": "0.31",
+          "E10": "-0.62",
+          "F10": "-0.85",
+          "A11": "FDI 2024 ($M)",
+          "B11": "412",
+          "C11": "2890",
+          "D11": "3250",
+          "E11": "1580",
+          "F11": "890",
+          "A12": "IMF Program Status",
+          "B12": "Negotiating",
+          "C12": "Active",
+          "D12": "Active",
+          "E12": "Staff-level agreement",
+          "F12": "None"
+        },
+        "created_at": "2026-05-23T01:54:18",
+        "modified_at": "2026-05-23T01:54:18"
+      }
+    }
+  }
+}

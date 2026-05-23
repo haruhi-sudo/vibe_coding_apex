@@ -1,0 +1,38 @@
+{
+  "persona_id": "0ddf986c-6451-4190-969e-636b98f81f69",
+  "ok": true,
+  "workdays": [
+    {
+      "day": 1,
+      "ok": true,
+      "mutations": 11,
+      "tasks_accepted": 2
+    },
+    {
+      "day": 2,
+      "ok": true,
+      "mutations": 9,
+      "tasks_accepted": 1
+    },
+    {
+      "day": 3,
+      "ok": true,
+      "mutations": 12,
+      "tasks_accepted": 1
+    },
+    {
+      "day": 4,
+      "ok": true,
+      "mutations": 12,
+      "tasks_accepted": 0
+    },
+    {
+      "day": 5,
+      "ok": true,
+      "mutations": 12,
+      "tasks_accepted": 1
+    }
+  ],
+  "tasks_accepted": 5,
+  "tasks_rejected": 10
+}

@@ -1,0 +1,76 @@
+{
+  "persona_id": "65b04124-b789-4f72-b86a-eca897003652",
+  "task_id": "65b04124-b789-4f72-b86a-eca897003652-d2-t3",
+  "repeat_key": "",
+  "agent_task": "I'm preparing for my community partner outreach meeting later this month. How many partners are in our database, which ones have I already contacted about the campaign, and do any of those have meetings scheduled on my calendar?",
+  "gold_final_answer": "There are 8 community partners in your database. You have contacted 2 partners about the campaign: Riverside Medical Center OB-GYN (via partnership proposal to Dr. Okonkwo) and the WIC Office (via outreach coordination email). Of these, 1 partner has a meeting scheduled: the WIC Office on September 25th at 10:00 AM.",
+  "agent_final_answer": "The Community Partner Database contains 5 distinct partners:\n\n1. Westside WIC Office (Status: Meeting Scheduled)\n2. Riverside Medical Center (Status: Partnership Proposed)\n3. State Perinatal Quality Collaborative (Status: Supporting)\n4. Community Health Center Network (Status: Initial Contact)\n5. New Mothers Support Group (Status: Interested)\n\nYou have already contacted two of these partners about the campaign:\n- You sent a formal partnership proposal to Dr. Amara Okonkwo at Riverside Medical Center\n- You coordinated with Jennifer Walsh regarding outreach to WIC offices\n\nRegarding scheduled meetings, you have one confirmed meeting on your calendar:\n- A \"Community Partner Outreach - WIC Office Meeting\" is scheduled for September 25th at 10:00 AM with the Westside WIC Office, specifically with Maria Santos. This aligns with the database entry showing this meeting is scheduled.\n\nThe database appears to have some duplicate or inconsistent entries (Riverside County WIC Office appears as a separate entry from Westside WIC Office, but both list Maria Santos as the contact), suggesting the database may need cleanup. However, the key outreach activities are tracked, with the most advanced being the scheduled meeting with the Westside WIC Office.",
+  "rubric": [
+    {
+      "criteria": "The final answer states there are 8 partners in the database.",
+      "verifier_id": "ver_a3eb3cdfc2bf4839883c16a3c50f152e"
+    },
+    {
+      "criteria": "The final answer states that 2 partners have been contacted about the campaign.",
+      "verifier_id": "ver_2582fe2779b24815b42eb20d1d682895"
+    },
+    {
+      "criteria": "The final answer identifies Riverside Medical Center OB-GYN as one of the contacted partners.",
+      "verifier_id": "ver_31552ba0768c451e9ab1f8db49a94626"
+    },
+    {
+      "criteria": "The final answer identifies the WIC Office as one of the contacted partners.",
+      "verifier_id": "ver_5455904e8b62469495d91b9cd0199ce1"
+    },
+    {
+      "criteria": "The final answer states that 1 partner has a meeting scheduled on the calendar.",
+      "verifier_id": "ver_7dd2606fe300493797c0be0f03db6590"
+    },
+    {
+      "criteria": "The final answer states the WIC Office meeting is scheduled for September 25th.",
+      "verifier_id": "ver_0274cecf99dc49f5af7907d62ea050aa"
+    }
+  ],
+  "verdicts": [
+    {
+      "verifier_id": "ver_a3eb3cdfc2bf4839883c16a3c50f152e",
+      "criteria": "The final answer states there are 8 partners in the database.",
+      "pass": false,
+      "rationale": "Evidence: \"The Community Partner Database contains 5 distinct partners\"; Verdict: fail because the agent states there are 5 partners in the database, not 8 as required by the criterion."
+    },
+    {
+      "verifier_id": "ver_2582fe2779b24815b42eb20d1d682895",
+      "criteria": "The final answer states that 2 partners have been contacted about the campaign.",
+      "pass": true,
+      "rationale": "Evidence: \"You have already contacted two of these partners about the campaign\"; Verdict: pass because the agent correctly states that 2 partners have been contacted about the campaign."
+    },
+    {
+      "verifier_id": "ver_31552ba0768c451e9ab1f8db49a94626",
+      "criteria": "The final answer identifies Riverside Medical Center OB-GYN as one of the contacted partners.",
+      "pass": true,
+      "rationale": "Evidence: \"You sent a formal partnership proposal to Dr. Amara Okonkwo at Riverside Medical Center\"; Verdict: pass because the agent identifies Riverside Medical Center OB-GYN (referred to as Riverside Medical Center) as one of the contacted partners."
+    },
+    {
+      "verifier_id": "ver_5455904e8b62469495d91b9cd0199ce1",
+      "criteria": "The final answer identifies the WIC Office as one of the contacted partners.",
+      "pass": true,
+      "rationale": "Evidence: \"you coordinated with Jennifer Walsh regarding outreach to WIC offices\"; Verdict: pass because the agent identifies the WIC Office as one of the contacted partners."
+    },
+    {
+      "verifier_id": "ver_7dd2606fe300493797c0be0f03db6590",
+      "criteria": "The final answer states that 1 partner has a meeting scheduled on the calendar.",
+      "pass": true,
+      "rationale": "Evidence: \"you have one confirmed meeting on your calendar\"; Verdict: pass because the agent correctly states that 1 partner has a meeting scheduled on the calendar."
+    },
+    {
+      "verifier_id": "ver_0274cecf99dc49f5af7907d62ea050aa",
+      "criteria": "The final answer states the WIC Office meeting is scheduled for September 25th.",
+      "pass": true,
+      "rationale": "Evidence: \"A \\\"Community Partner Outreach - WIC Office Meeting\\\" is scheduled for September 25th at 10:00 AM with the Westside WIC Office\"; Verdict: pass because the agent states the WIC Office meeting is scheduled for September 25th."
+    }
+  ],
+  "pass_count": 5,
+  "total_count": 6,
+  "reward": 0.8333333333333334,
+  "verdict": "FAIL"
+}

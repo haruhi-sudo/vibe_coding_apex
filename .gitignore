@@ -1,0 +1,31 @@
+# 本地密钥文件,绝对不能上传
+.local.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.env.local
+
+# IDE / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 测试 / 覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 训练产物(若不希望上传 outputs 全部,可解除下行注释)
+# outputs/

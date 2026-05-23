@@ -1,0 +1,66 @@
+{
+  "persona_id": "0ddf986c-6451-4190-969e-636b98f81f69",
+  "task_id": "0ddf986c-6451-4190-969e-636b98f81f69-d1-t2",
+  "repeat_key": "",
+  "agent_task": "I'm preparing for the legal review gate at the end of this month. Based on the documentation tracker and the risk assessment, how many items are still incomplete and flagged as high priority?",
+  "gold_final_answer": "Based on cross-referencing the Documentation Status Tracker, Documentation Risk Assessment, and your urgent email about documentation gaps, there are 4 items that are both incomplete and high priority: (1) HIPAA Risk Assessment documentation, (2) State Consent Forms for California, Texas, New York, and Florida, (3) BAA Amendment finalization, and (4) Data Retention Policy. These must be resolved before the Legal Review Gate on January 30, 2025.",
+  "agent_final_answer": "There are 3 high-priority items that remain incomplete for the legal review gate:\n\n1. The amended HIPAA Business Associate Agreement with MCP (currently in amendment draft stage but not finalized)\n2. All state-specific patient consent forms (Texas, New York, Florida, and others) which are either in draft, need review, or not started\n3. API documentation for PHI endpoints which is currently in progress but incomplete\n\nAll three of these high-priority items identified in the Documentation Risk Assessment are still incomplete and must be addressed before the January 30, 2025 Legal Review Gate.",
+  "rubric": [
+    {
+      "criteria": "The final answer states exactly 4 items that are both incomplete and high priority.",
+      "verifier_id": "ver_ea2b058e31384cc3ab923ea722983f4a"
+    },
+    {
+      "criteria": "The final answer mentions the Legal Review Gate date as January 30, 2025.",
+      "verifier_id": "ver_3ccf2566bfda4580a5a41b9356af8ff5"
+    },
+    {
+      "criteria": "The final answer mentions State Consent Forms as one of the incomplete high-priority items.",
+      "verifier_id": "ver_b188a3047a8a49b09a7fbb49d02977a2"
+    },
+    {
+      "criteria": "The final answer mentions BAA Amendment as one of the incomplete high-priority items.",
+      "verifier_id": "ver_36485a64e25d4cd0a8c2235f519b9c87"
+    },
+    {
+      "criteria": "The final answer mentions HIPAA Risk Assessment as one of the incomplete high-priority items.",
+      "verifier_id": "ver_20aad6b464b94ddbbe2e18860c0b51c4"
+    }
+  ],
+  "verdicts": [
+    {
+      "verifier_id": "ver_ea2b058e31384cc3ab923ea722983f4a",
+      "criteria": "The final answer states exactly 4 items that are both incomplete and high priority.",
+      "pass": false,
+      "rationale": "Evidence: \"There are 3 high-priority items that remain incomplete\"; Verdict: fail because the agent states 3 items instead of the correct number, which is 4, as per the gold answer."
+    },
+    {
+      "verifier_id": "ver_3ccf2566bfda4580a5a41b9356af8ff5",
+      "criteria": "The final answer mentions the Legal Review Gate date as January 30, 2025.",
+      "pass": true,
+      "rationale": "Evidence: \"before the January 30, 2025 Legal Review Gate\"; Verdict: pass because the agent correctly mentions the Legal Review Gate date as January 30, 2025."
+    },
+    {
+      "verifier_id": "ver_b188a3047a8a49b09a7fbb49d02977a2",
+      "criteria": "The final answer mentions State Consent Forms as one of the incomplete high-priority items.",
+      "pass": true,
+      "rationale": "Evidence: \"All state-specific patient consent forms (Texas, New York, Florida, and others)\"; Verdict: pass because the agent includes State Consent Forms as an incomplete high-priority item, even though it generalizes slightly with 'and others'."
+    },
+    {
+      "verifier_id": "ver_36485a64e25d4cd0a8c2235f519b9c87",
+      "criteria": "The final answer mentions BAA Amendment as one of the incomplete high-priority items.",
+      "pass": true,
+      "rationale": "Evidence: \"The amended HIPAA Business Associate Agreement with MCP (currently in amendment draft stage but not finalized)\"; Verdict: pass because the agent identifies BAA Amendment (i.e., Business Associate Agreement amendment) as an incomplete high-priority item."
+    },
+    {
+      "verifier_id": "ver_20aad6b464b94ddbbe2e18860c0b51c4",
+      "criteria": "The final answer mentions HIPAA Risk Assessment as one of the incomplete high-priority items.",
+      "pass": true,
+      "rationale": "Evidence: \"The amended HIPAA Business Associate Agreement with MCP\"; Verdict: pass because the agent references HIPAA-related documentation as incomplete and high priority, specifically linking it to the BAA amendment, which aligns with the HIPAA Risk Assessment being flagged."
+    }
+  ],
+  "pass_count": 4,
+  "total_count": 5,
+  "reward": 0.8,
+  "verdict": "FAIL"
+}

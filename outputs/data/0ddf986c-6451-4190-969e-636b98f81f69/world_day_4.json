@@ -1,0 +1,569 @@
+{
+  "file_system": {
+    "files": {
+      "/projects/meridian-platform/legal/Documentation_Risk_Assessment_2025-01.md": {
+        "content": "# Documentation Risk Assessment\n## Meridian Healthcare Platform\n**Prepared by:** Senior Legal Counsel\n**Date:** January 14, 2025\n**Status:** CONFIDENTIAL - Attorney Work Product\n\n### Executive Summary\nFollowing a comprehensive review of project documentation for the Meridian Healthcare Platform, this assessment identifies material gaps that expose Vertex Technologies Inc. to significant legal and regulatory risk. Immediate remediation is required prior to the January 30, 2025 Legal Review Gate.\n\n### Critical Findings\n\n#### 1. Data Processing Agreement Gaps\n**Risk Level: HIGH**\n- The Data Processing Agreement (DPA) with MedConnect Partners (MCP) lacks required HIPAA Business Associate Agreement (BAA) provisions\n- Section 4.2 regarding data breach notification timelines is inconsistent with 45 CFR 164.410\n- Missing: Required patient consent workflow documentation for data sharing\n\n**Legal Exposure:** Potential HIPAA violations carrying penalties up to $1.5M per incident category; contractual disputes with MCP.\n\n#### 2. Incomplete API Documentation\n**Risk Level: MEDIUM-HIGH**\n- API endpoints handling PHI (Protected Health Information) documented in only 67% of cases\n- Authentication/authorization flows for patient record access lack complete audit trail specifications\n- Third-party integration documentation for LabCorp and Quest Diagnostics interfaces remains in draft form\n\n**Legal Exposure:** Regulatory non-compliance during OCR audit; potential breach liability due to undocumented security controls.\n\n#### 3. Consent Management Documentation Deficiencies\n**Risk Level: HIGH**\n- Patient consent forms do not address all required elements under 45 CFR 164.508\n- Electronic consent workflow documentation incomplete - no version control or audit trail specifications\n- Missing: State-specific consent requirements for California (CCPA/CPRA), Texas, and New York\n\n**Legal Exposure:** Invalid patient consents leading to unauthorized disclosure claims; state regulatory penalties.\n\n#### 4. Vendor Due Diligence Documentation\n**Risk Level: MEDIUM**\n- Cloud infrastructure provider (AWS) BAA on file but vendor security assessment questionnaire incomplete\n- Subcontractor flow-down provisions not documented for two third-party service providers\n- Incident response SLA documentation missing for critical vendors\n\n### Recommended Actions\n\n| Priority | Action Item | Owner | Due Date |\n|----------|-------------|-------|----------|\n| Critical | Execute amended BAA with MCP | Legal | Jan 20 |\n| Critical | Complete state-specific consent forms | Legal/Compliance | Jan 22 |\n| High | Finalize API documentation for PHI endpoints | Engineering | Jan 24 |\n| High | Complete vendor security assessments | Procurement | Jan 27 |\n| Medium | Document incident response SLAs | Legal/Operations | Jan 29 |\n\n### Regulatory Timeline\n- **January 30, 2025:** Internal Legal Review Gate\n- **February 15, 2025:** External Compliance Audit (Morrison & Cole LLP)\n- **March 1, 2025:** OCR Pre-Certification Review\n- **April 1, 2025:** Target Launch Date\n\n### Conclusion\nCurrent documentation deficiencies present material risk to the Meridian Platform launch timeline and expose the company to regulatory enforcement action. I recommend escalating this assessment to the Executive Steering Committee and requiring sign-off from all responsible parties before proceeding to the Legal Review Gate.\n\n---\n*This document is protected by attorney-client privilege and prepared in anticipation of legal proceedings. Do not distribute without Legal Department approval.*",
+        "size": 3560,
+        "created_at": "2026-05-23T01:54:47",
+        "modified_at": "2026-05-23T01:54:47",
+        "mime": "text/markdown"
+      },
+      "/projects/meridian-platform/legal/contracts/MCP_Amendment_Draft_v3.docx": {
+        "content": "AMENDMENT NO. 3 TO DATA PROCESSING AGREEMENT\n\nBETWEEN: VERTEX TECHNOLOGIES INC. (\"Vertex\")\nAND: MEDCONNECT PARTNERS LLC (\"MCP\")\n\nEFFECTIVE DATE: [PENDING EXECUTION]\n\nWHEREAS, Vertex and MCP entered into a Data Processing Agreement dated March 15, 2024 (the \"Original Agreement\");\nWHEREAS, the parties desire to amend the Original Agreement to incorporate HIPAA Business Associate provisions and address regulatory compliance requirements;\n\nNOW, THEREFORE, the parties agree as follows:\n\n1. HIPAA COMPLIANCE PROVISIONS\n\n1.1 Business Associate Status. The parties acknowledge that MCP functions as a Business Associate under 45 CFR 160.103 with respect to Protected Health Information (PHI) accessed, maintained, or transmitted in connection with the Services.\n\n1.2 Permitted Uses and Disclosures. MCP shall:\n(a) Use or disclose PHI only as permitted by the Original Agreement or as required by law;\n(b) Not use or disclose PHI in any manner that would violate the Privacy Rule if used or disclosed by Vertex;\n(c) Implement appropriate safeguards as required by 45 CFR 164.504(e)(2).\n\n1.3 Breach Notification. In accordance with 45 CFR 164.410, MCP shall notify Vertex within forty-eight (48) hours of discovery of any unauthorized acquisition, access, use, or disclosure of PHI.\n\n[REMAINING SECTIONS TO BE DRAFTED - PENDING LEGAL REVIEW]\n\n2. DATA SECURITY REQUIREMENTS\n\n2.1 Technical Safeguards. MCP shall implement and maintain:\n(a) Encryption of PHI at rest using AES-256 or equivalent;\n(b) Encryption of PHI in transit using TLS 1.3 or higher;\n(c) Multi-factor authentication for all systems accessing PHI;\n(d) Audit logging with minimum 6-year retention.\n\n[SECTION INCOMPLETE - AWAITING SECURITY TEAM INPUT]\n\n3. SUBCONTRACTOR PROVISIONS\n\n3.1 MCP shall ensure that any subcontractor or agent to whom MCP provides PHI agrees to the same restrictions and conditions that apply to MCP under this Amendment.\n\n[FLOW-DOWN LANGUAGE TO BE ADDED - CURRENTLY UNDER NEGOTIATION]\n\n---\n\nDRAFT STATUS: v3 - PENDING LEGAL REVIEW\nLast revised: January 13, 2025\nPrepared by: Senior Legal Counsel, Vertex Technologies Inc.\n\n**ACTION REQUIRED:** Complete Sections 2.1(d) audit requirements and Section 3 subcontractor provisions before January 20, 2025.",
+        "size": 2236,
+        "created_at": "2026-05-23T01:54:47",
+        "modified_at": "2026-05-23T01:54:47",
+        "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+      },
+      "/projects/meridian-platform/legal/compliance/Consent_Form_State_Matrix.xlsx": {
+        "content": "Patient Consent Requirements by State - Meridian Healthcare Platform\n\nSTATE | CONSENT TYPE | MINOR PROVISIONS | MENTAL HEALTH | HIV/AIDS | GENETIC INFO | SUBSTANCE ABUSE | FORM VERSION | STATUS\nCalifornia | Written + Electronic | 12+ may consent for certain services | Separate authorization required | Written consent mandatory | GINA compliance required | 42 CFR Part 2 compliant | v2.1 | NEEDS REVIEW\nTexas | Written | Minor consent provisions apply | Restricted access | Specific HIV form required | Include in general consent | Separate consent form | v1.8 | INCOMPLETE\nNew York | Written + Electronic | 16+ may consent for treatment | Mental hygiene law applies | Article 27-F compliance | Required provisions | OASAS requirements | v2.0 | DRAFT\nFlorida | Written | Specific minor consent statutes | Chapter 394 compliance | Separate authorization | Include provisions | Separate form | v1.5 | NOT STARTED\nIllinois | Written + Electronic | Mature minor doctrine applies | Mental Health Act | HIV testing law | GINA + state law | Federal + state | v1.9 | NEEDS REVIEW\nPennsylvania | Written | Age-based provisions | MH/ID Act | Confidentiality required | Genetic testing law | Act 106 compliance | v1.7 | INCOMPLETE\n\nNOTES:\n- All states require HIPAA authorization elements per 45 CFR 164.508\n- Electronic consent must comply with ESIGN Act and UETA\n- Version control through DocuSign required for audit trail\n- Spanish translations required for CA, TX, FL\n\nLEGAL REVIEW STATUS: DRAFT - Pending state counsel review for TX, NY, FL\nLast updated: January 12, 2025",
+        "size": 1566,
+        "created_at": "2026-05-23T01:54:47",
+        "modified_at": "2026-05-23T01:54:47",
+        "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      }
+    }
+  },
+  "email": {
+    "next_id": 14,
+    "next_thread_id": 13,
+    "user_email": "self@company.com",
+    "messages": [
+      {
+        "id": "msg_000001",
+        "folder": "sent",
+        "from": "self@company.com",
+        "to": [
+          "sarah.chen@vertextech.com"
+        ],
+        "cc": [
+          "michael.torres@vertextech.com",
+          "amanda.liu@vertextech.com"
+        ],
+        "subject": "URGENT: Critical Documentation Gaps Identified - Action Required Before Legal Review Gate",
+        "body": "Sarah,\n\nFollowing my comprehensive review of the Meridian Platform documentation, I have identified several critical gaps that must be addressed before we can proceed to the Legal Review Gate on January 30th. I have documented these findings in the attached risk assessment.\n\nCRITICAL ITEMS REQUIRING IMMEDIATE ATTENTION:\n\n1. MCP Business Associate Agreement Amendment\n   - The current DPA lacks required HIPAA BAA provisions\n   - I have drafted Amendment No. 3 and scheduled a negotiation call with MCP legal for this Friday (Jan 17th) at 10am\n   - Target execution: January 20th\n\n2. State Consent Forms\n   - Texas and Florida forms are incomplete or not started\n   - California form needs external counsel review\n   - We are at risk of missing the January 22nd deadline\n   - I recommend engaging local counsel in FL immediately\n\n3. API Documentation (PHI Endpoints)\n   - Currently only 67% documented\n   - Michael, can Engineering prioritize the remaining endpoints by January 24th?\n\n4. Vendor Security Assessments\n   - Two critical vendors still need completed questionnaires\n   - Procurement is following up but timeline is tight\n\nI have updated the Legal Risk Register and Documentation Status Tracker with all action items and owners.\n\nThe January 30th Legal Review Gate is at risk if we cannot resolve the critical items (LR-001, LR-002) by next week. I recommend escalating this to the Executive Steering Committee if we do not see meaningful progress by January 20th.\n\nPlease confirm receipt and let's discuss resource allocation during tomorrow's Steering Committee meeting.\n\nBest regards,\nSenior Legal Counsel\nVertex Technologies Inc.\n\nAttachment: Documentation_Risk_Assessment_2025-01.md",
+        "attachments": [
+          "/projects/meridian-platform/legal/Documentation_Risk_Assessment_2025-01.md"
+        ],
+        "timestamp": "2026-05-23T01:54:47",
+        "thread_id": "thr_000001",
+        "read": true
+      },
+      {
+        "id": "msg_000002",
+        "folder": "sent",
+        "from": "self@company.com",
+        "to": [
+          "e.rodriguez@morrisoncole.com"
+        ],
+        "cc": [],
+        "subject": "MCP BAA Amendment - Preparation for Friday Call",
+        "body": "Elena,\n\nThank you for agreeing to support us on the MedConnect Partners BAA amendment negotiation. As discussed, we have a critical call this Friday, January 17th at 10am ET with MCP's legal team.\n\nBACKGROUND:\nVertex entered into a Data Processing Agreement with MCP in March 2024. Upon legal review, we identified that the agreement lacks required HIPAA Business Associate provisions, putting us at significant regulatory risk as we prepare for OCR pre-certification.\n\nKEY NEGOTIATION POINTS:\n\n1. Breach Notification Timeline\n   - We are requiring 48-hour notification per 45 CFR 164.410\n   - MCP may push back requesting 72 hours\n   - We need to hold firm on 48 hours given our regulatory timeline\n\n2. Subcontractor Flow-Down Provisions\n   - MCP uses two subcontractors that may access PHI\n   - We need contractual flow-down of all BAA obligations\n   - Section 3 of the amendment addresses this but needs strengthening\n\n3. Security Requirements\n   - Section 2.1 includes technical safeguards\n   - We need audit logging requirements added (minimum 6-year retention)\n\nI have attached the current draft amendment for your review. Please let me know if you have any questions before the call.\n\nCall Details:\nDate: Friday, January 17, 2025\nTime: 10:00am - 11:30am ET\nZoom: https://vertextech.zoom.us/j/8923475612\n\nBest regards,\nSenior Legal Counsel\nVertex Technologies Inc.\n\nAttachment: MCP_Amendment_Draft_v3.docx",
+        "attachments": [
+          "/projects/meridian-platform/legal/contracts/MCP_Amendment_Draft_v3.docx"
+        ],
+        "timestamp": "2026-05-23T01:54:47",
+        "thread_id": "thr_000002",
+        "read": true
+      },
+      {
+        "id": "msg_000003",
+        "folder": "sent",
+        "from": "self@company.com",
+        "to": [
+          "james.wright@vertextech.com"
+        ],
+        "cc": [
+          "sarah.chen@vertextech.com"
+        ],
+        "subject": "Legal Review Gate - Documentation Requirements for Product Sign-Off",
+        "body": "James,\n\nI wanted to provide you with advance notice of the documentation requirements that will need Product sign-off before the Legal Review Gate on January 30th.\n\nAs VP of Product, you will be required to certify that:\n\n1. All patient-facing consent workflows are documented and compliant with state requirements\n2. Product requirements for audit trails and compliance reporting are complete\n3. User access controls and authentication flows are documented\n4. Data retention and deletion features meet regulatory requirements\n\nCURRENT STATUS:\n- Consent workflow documentation is incomplete (particularly for TX and FL)\n- Audit trail specifications are not yet finalized\n- Authentication documentation is in progress with Engineering\n\nI recommend scheduling a brief sync with your Product team to ensure they understand the documentation requirements and timeline. Sarah can help coordinate.\n\nPlease let me know if you have any questions about the Legal Review Gate process or your sign-off requirements.\n\nBest regards,\nSenior Legal Counsel\nVertex Technologies Inc.",
+        "attachments": [],
+        "timestamp": "2026-05-23T01:54:47",
+        "thread_id": "thr_000003",
+        "read": true
+      },
+      {
+        "id": "msg_000004",
+        "folder": "sent",
+        "from": "self@company.com",
+        "to": [
+          "e.rodriguez@morrisoncole.com"
+        ],
+        "cc": [
+          "amanda.liu@vertextech.com"
+        ],
+        "subject": "MCP BAA Amendment v3 - Review Request Before Friday Call",
+        "body": "Hi Elena,\n\nI've reviewed the MCP BAA Amendment Draft v3 and have a few items I'd like your input on before our Friday negotiation call:\n\n1. Section 4.2 (Security Incident Notification) - The proposed 48-hour window seems tight given our internal review processes. Can we negotiate 72 hours?\n\n2. Exhibit C (Technical Safeguards) - There's a discrepancy between the encryption requirements here and our current infrastructure. Need to discuss flexibility.\n\n3. Indemnification clause (Section 7) - The carve-out for subcontractors needs clarification.\n\nCould you review and let me know your thoughts? I'd like to have a clear strategy before the call.\n\nBest regards",
+        "attachments": [],
+        "timestamp": "2026-05-23T01:55:26",
+        "thread_id": "thr_000004",
+        "read": true
+      },
+      {
+        "id": "msg_000005",
+        "folder": "sent",
+        "from": "self@company.com",
+        "to": [
+          "james.wright@vertextech.com",
+          "sarah.chen@vertextech.com"
+        ],
+        "cc": [],
+        "subject": "State Consent Form Requirements - Compliance Memo for Product Review",
+        "body": "Hi James, Sarah,\n\nI've prepared a compliance memo summarizing the state-specific consent form requirements for Meridian Platform. Key takeaway: we need configurable consent text by jurisdiction, with California, Texas, New York, and Florida requiring enhanced language.\n\nPlease review the memo at /projects/meridian-platform/legal/compliance/ and let me know if you have questions before the Legal Review Gate on Jan 30th.\n\nBest regards",
+        "attachments": [],
+        "timestamp": "2026-05-23T01:55:26",
+        "thread_id": "thr_000005",
+        "read": true
+      },
+      {
+        "id": "msg_000006",
+        "folder": "sent",
+        "from": "self@company.com",
+        "to": [
+          "michael.torres@vertextech.com"
+        ],
+        "cc": [],
+        "subject": "Steering Committee Tomorrow - BAA Amendment & Consent Forms",
+        "body": "Michael,\n\nQuick heads-up on two items for tomorrow's Legal Steering Committee:\n\n1. BAA Amendment - I'm reviewing v3 now and have a prep call with Amanda this afternoon. Will flag any technical concerns that need your input.\n\n2. Consent Forms - Sent a compliance memo to James and Sarah. The configurable text requirement may impact the development timeline.\n\nLet me know if you'd like to discuss before the meeting.\n\nBest regards",
+        "attachments": [],
+        "timestamp": "2026-05-23T01:55:26",
+        "thread_id": "thr_000006",
+        "read": true
+      },
+      {
+        "id": "msg_000007",
+        "folder": "sent",
+        "from": "self@company.com",
+        "to": [
+          "sarah.chen@vertextech.com"
+        ],
+        "cc": [],
+        "subject": "Steering Committee Prep - BAA Amendment Status & Discussion Points",
+        "body": "Hi Sarah,\n\nFollowing my prep call with Amanda Liu today, I wanted to share a quick summary ahead of tomorrow's Steering Committee meeting.\n\nBAA AMENDMENT STATUS:\n- Draft v3 under review with External Counsel Elena Rodriguez\n- Prep call scheduled for Friday 1/17 at 10 AM with Morrison & Cole\n- Key negotiation points identified and prioritized\n\nDOCUMENTATION GAPS:\n- Consent Form State Matrix: In progress, targeting completion by 1/22\n- Risk Register updated with 3 new items related to state consent requirements\n\nI'll present the full status update at tomorrow's meeting. Let me know if you need anything in advance.\n\nBest regards",
+        "attachments": [],
+        "timestamp": "2026-05-23T02:05:38",
+        "thread_id": "thr_000007",
+        "read": true
+      },
+      {
+        "id": "msg_000008",
+        "folder": "sent",
+        "from": "self@company.com",
+        "to": [
+          "self@company.com"
+        ],
+        "cc": [],
+        "subject": "Re: MCP BAA Amendment - Preparation for Friday Call",
+        "body": "Elena,\n\nFollowing up on my earlier request - I've identified specific provisions in the BAA Amendment that need your input before our Friday negotiation call:\n\n1. Breach notification timeline (Section 4.2) - pushing for 48 hours vs their proposed 72\n2. Subcontractor flow-down (Section 6.1) - missing required HIPAA language\n3. Audit rights (Section 8.3) - scope and frequency concerns\n\nI've prepared a strategy document and would appreciate your input on approach. Could we connect briefly Thursday morning if time permits?\n\nThanks in advance for your guidance.",
+        "attachments": [],
+        "timestamp": "2026-05-23T02:05:38",
+        "thread_id": "thr_000002",
+        "read": true,
+        "in_reply_to": "msg_000002"
+      },
+      {
+        "id": "msg_000009",
+        "folder": "sent",
+        "from": "self@company.com",
+        "to": [
+          "sarah.chen@vertextech.com",
+          "james.wright@vertextech.com",
+          "michael.torres@vertextech.com"
+        ],
+        "cc": [
+          "amanda.liu@vertextech.com"
+        ],
+        "subject": "Steering Committee Agenda & Materials - January 16, 2025",
+        "body": "Team,\n\nAhead of tomorrow's Weekly Legal Steering Committee at 9:00 AM, I've prepared the following materials for review:\n\n1. Updated Legal Risk Register - 3 new medium-risk items identified\n2. BAA Amendment Negotiation Strategy - key talking points for Friday's call\n3. Consent Form State Matrix - 6 states require additional disclosures\n\nPlease review the attached documents and come prepared to discuss:\n- Product timeline for consent form implementation\n- Technology resource allocation for documentation updates\n- Any concerns ahead of the 2025-01-30 Legal Review Gate\n\nLet me know if you have any questions before the meeting.\n\nBest regards,\nSenior Legal Counsel\nVertex Technologies Inc.",
+        "attachments": [
+          "/projects/meridian-platform/legal/Documentation_Risk_Assessment_2025-01.md"
+        ],
+        "timestamp": "2026-05-23T02:18:05",
+        "thread_id": "thr_000008",
+        "read": true
+      },
+      {
+        "id": "msg_000010",
+        "folder": "sent",
+        "from": "self@company.com",
+        "to": [
+          "e.rodriguez@morrisoncole.com"
+        ],
+        "cc": [],
+        "subject": "BAA Amendment v3 - Final Comments Before Friday Negotiation Call",
+        "body": "Elena,\n\nThank you for your continued support on the Meridian Platform BAA Amendment. Following my review of v3 and our internal compliance review with Dr. Amanda Liu, we have the following final comments:\n\n1. Breach Notification (Section 4.2): We remain concerned about the 48-hour notification requirement. Our operational capability supports 72 hours. Can we negotiate a compromise at 60 hours with immediate verbal notification followed by written within 24 hours?\n\n2. Indemnification Cap (Section 7.3): The proposed $2M cap is below our risk threshold. We request $3.5M or a tiered structure based on data volume.\n\n3. Audit Rights (Section 5.1): Please confirm whether the quarterly audit provision survived your redline - this is critical for our HIPAA compliance posture.\n\nI look forward to discussing these points on Friday's call at 10:00 AM.\n\nBest regards,\nSenior Legal Counsel\nVertex Technologies Inc.",
+        "attachments": [],
+        "timestamp": "2026-05-23T02:18:05",
+        "thread_id": "thr_000009",
+        "read": true
+      },
+      {
+        "id": "msg_000011",
+        "folder": "sent",
+        "from": "self@company.com",
+        "to": [
+          "e.rodriguez@morrisoncole.com"
+        ],
+        "cc": [
+          "amanda.liu@vertextech.com"
+        ],
+        "subject": "BAA Amendment v3 - Clarifying Questions Before Friday Negotiation",
+        "body": "Hi Elena,\n\nThank you for your continued support on the Meridian Platform BAA Amendment. Ahead of Friday's negotiation call with MCP, Amanda and I have reviewed v3 of the draft and identified a few clarifying points:\n\n1. Subsection 4.2(b) - Breach Notification Timeline: We want to confirm whether the 72-hour window applies to 'discovery' or 'confirmation' of a breach. MCP's counsel has pushed back on this distinction in preliminary discussions.\n\n2. Exhibit A - Permissible Uses: Can you provide guidance on whether population health analytics falls within the 'treatment, payment, and healthcare operations' scope without additional authorization?\n\n3. Termination Clause (Section 9): We'd like your assessment of MCP's proposed 180-day transition period post-termination - is this standard for healthcare technology arrangements?\n\nWe have our internal prep call this afternoon and would appreciate any preliminary thoughts you can share by Thursday morning.\n\nBest regards",
+        "attachments": [],
+        "timestamp": "2026-05-23T02:28:50",
+        "thread_id": "thr_000010",
+        "read": true
+      },
+      {
+        "id": "msg_000012",
+        "folder": "sent",
+        "from": "self@company.com",
+        "to": [
+          "michael.torres@vertextech.com"
+        ],
+        "cc": [],
+        "subject": "BAA Amendment Negotiation - Key Talking Points for Friday's Call",
+        "body": "Hi Michael,\n\nFollowing today's prep session with Amanda, I wanted to share the key talking points for Friday's BAA Amendment negotiation call with MCP:\n\n**Our Priority Positions:**\n1. Breach notification within 72 hours of confirmed discovery - this aligns with HITECH guidance and protects our regulatory posture\n2. Population health analytics must be included in permissible uses - essential for Meridian's Q2 roadmap\n3. Quarterly audit rights with 30-day notice - annual audits are insufficient for ongoing HIPAA compliance validation\n\n**Potential Concessions:**\n- We may accept a longer transition period (up to 120 days) post-termination if data portability terms are favorable\n- Liability cap has some flexibility if we secure favorable breach notification language\n\n**Technical Input Needed:**\nCould you confirm whether our current architecture supports the data portability format MCP mentioned in their counterproposal (FHIR-compliant export)? Amanda flagged this as a potential technical discussion point.\n\nPlease let me know if you have any questions before Friday.\n\nBest regards",
+        "attachments": [],
+        "timestamp": "2026-05-23T02:28:50",
+        "thread_id": "thr_000011",
+        "read": true
+      },
+      {
+        "id": "msg_000013",
+        "folder": "sent",
+        "from": "self@company.com",
+        "to": [
+          "sarah.chen@vertextech.com",
+          "james.wright@vertextech.com"
+        ],
+        "cc": [],
+        "subject": "Steering Committee Tomorrow - Final Confirmation & Pre-Read Reminder",
+        "body": "Hi Sarah and James,\n\nA quick reminder that tomorrow's Steering Committee meeting (9:00 AM) will cover:\n\n1. BAA Amendment negotiation status and strategy for Friday's call\n2. Documentation compliance gaps - consent form state matrix update\n3. Legal Review Gate timeline confirmation (January 30)\n\nPre-read materials were circulated yesterday. Please let me know if you have any questions or need additional context before the meeting.\n\nAmanda and Michael have been briefed separately on their respective action items.\n\nLooking forward to the discussion.\n\nBest regards",
+        "attachments": [],
+        "timestamp": "2026-05-23T02:28:50",
+        "thread_id": "thr_000012",
+        "read": true
+      }
+    ]
+  },
+  "calendar": {
+    "next_id": 5,
+    "events": [
+      {
+        "id": "evt_000001",
+        "title": "URGENT: MCP BAA Amendment Negotiation Call",
+        "start": "2025-01-17T10:00:00",
+        "end": "2025-01-17T11:30:00",
+        "description": "Critical negotiation call with MedConnect Partners legal team to finalize HIPAA Business Associate Agreement Amendment.\n\nAgenda:\n1. Review Amendment No. 3 draft terms\n2. Discuss breach notification timeline (48-hour requirement)\n3. Finalize subcontractor flow-down provisions\n4. Address security requirements in Section 2\n5. Target execution by January 20\n\nPreparation Required:\n- Review draft amendment at /projects/meridian-platform/legal/contracts/MCP_Amendment_Draft_v3.docx\n- Coordinate with Elena Rodriguez (external counsel) on negotiation points\n- Prepare fallback positions on breach notification timeline\n\nCall-in Details:\nZoom: https://vertextech.zoom.us/j/8923475612\nParticipant PIN: 778899\n\nAttendees from MCP:\n- Jennifer Walsh, General Counsel\n- David Kim, VP Operations",
+        "location": "Zoom + Conference Room A",
+        "attendees": [
+          "sarah.chen@vertextech.com",
+          "michael.torres@vertextech.com",
+          "e.rodriguez@morrisoncole.com"
+        ],
+        "organizer": "self@company.com"
+      },
+      {
+        "id": "evt_000002",
+        "title": "Legal Review Gate - Meridian Platform",
+        "start": "2025-01-30T14:00:00",
+        "end": "2025-01-30T17:00:00",
+        "description": "Formal Legal Review Gate for Meridian Healthcare Platform. All documentation must be complete or have accepted risk mitigation plans.\n\nRequired Materials (due January 28):\n- Completed Documentation Compliance Checklist\n- Updated Risk Register\n- All consent forms finalized\n- BAA amendments executed\n- API documentation complete\n- Vendor assessments complete\n\nDecision Points:\n1. Approval to proceed to External Compliance Audit (Feb 15)\n2. Conditional approval with remediation timeline\n3. Gate failure with remediation plan\n\nAttendees must review:\n- /projects/meridian-platform/legal/Documentation_Risk_Assessment_2025-01.md\n- Meridian Platform - Legal Risk Register (docs)\n- Documentation Compliance Checklist (docs)",
+        "location": "Executive Conference Room + Zoom",
+        "attendees": [
+          "sarah.chen@vertextech.com",
+          "michael.torres@vertextech.com",
+          "amanda.liu@vertextech.com",
+          "james.wright@vertextech.com"
+        ],
+        "organizer": "self@company.com"
+      },
+      {
+        "id": "evt_000003",
+        "title": "Weekly Legal Steering Committee",
+        "start": "2025-01-16T09:00:00",
+        "end": "2025-01-16T10:00:00",
+        "description": "Agenda:\n1. BAA Amendment negotiation status update\n2. Consent form compliance timeline\n3. Documentation gaps - risk mitigation review\n4. Legal Review Gate preparation\n\nMaterials: Legal Risk Register (doc_000001), BAA Amendment Negotiation Strategy (doc_000004)",
+        "location": "Conference Room B",
+        "attendees": [
+          "amanda.liu@vertextech.com",
+          "sarah.chen@vertextech.com"
+        ],
+        "organizer": "self@company.com"
+      },
+      {
+        "id": "evt_000004",
+        "title": "BAA Amendment Prep Call - Amanda & Legal",
+        "start": "2025-01-15T15:30:00",
+        "end": "2025-01-15T16:00:00",
+        "description": "Quick sync to align on BAA Amendment negotiation strategy before Friday's call with vendor.",
+        "location": "",
+        "attendees": [
+          "amanda.liu@vertextech.com"
+        ],
+        "organizer": "self@company.com"
+      }
+    ]
+  },
+  "docs": {
+    "next_id": 5,
+    "documents": {
+      "doc_000001": {
+        "id": "doc_000001",
+        "title": "Meridian Platform - Legal Risk Register",
+        "folder": "/projects/meridian-platform/legal",
+        "sections": [
+          {
+            "id": "sec_1",
+            "heading": "Document Control",
+            "body": "Document Owner: Senior Legal Counsel\nVersion: 2.3\nLast Updated: January 14, 2025\nClassification: CONFIDENTIAL - Internal Use Only\n\nThis register tracks legal and regulatory risks identified during the Meridian Healthcare Platform development. All risks are reviewed weekly by the Legal Steering Committee."
+          },
+          {
+            "id": "sec_2",
+            "heading": "Active Risks",
+            "body": "RISK ID | CATEGORY | DESCRIPTION | PROBABILITY | IMPACT | MITIGATION STATUS | OWNER\nLR-001 | Regulatory | HIPAA BAA provisions missing from MCP contract | High | Critical | Amendment drafted, pending execution | Legal Counsel\nLR-002 | Compliance | Patient consent forms incomplete for 4 states | High | High | Draft forms in review | Legal Counsel\nLR-003 | Liability | API documentation gaps for PHI endpoints | Medium | High | Engineering remediation in progress | CTO\nLR-004 | Regulatory | OCR pre-certification timeline at risk | Medium | Critical | Weekly steering committee reviews | Project Manager\nLR-005 | Contract | Vendor security assessments incomplete | Medium | Medium | Procurement accelerating | Procurement\nLR-006 | Liability | Audit trail specifications missing for consent workflow | Medium | High | Requirements gathering | Compliance\nLR-007 | Regulatory | State-specific privacy law compliance (CCPA/CPRA) | Medium | High | External counsel engaged | Legal Counsel\nLR-008 | Contract | Subcontractor flow-down provisions undocumented | Low | High | Amendment drafting | Legal Counsel"
+          },
+          {
+            "id": "sec_3",
+            "heading": "Closed Risks",
+            "body": "RISK ID | CATEGORY | DESCRIPTION | CLOSE DATE | RESOLUTION\nLR-009 | Contract | AWS BAA execution | Dec 15, 2024 | BAA executed and filed\nLR-010 | Compliance | Privacy policy draft incomplete | Jan 5, 2025 | Policy approved by Legal\nLR-011 | Regulatory | FDA classification unclear | Jan 8, 2025 | Confirmed not a medical device per FDA guidance"
+          },
+          {
+            "id": "sec_4",
+            "heading": "Risk Escalation Matrix",
+            "body": "Impact ↓ / Probability → | Low | Medium | High\nCritical | Escalate to Board | Escalate to CEO | Immediate Board notification\nHigh | Weekly report | Steering Committee | Executive escalation\nMedium | Monitor | Weekly review | Steering Committee\nLow | Accept | Monitor | Weekly report\n\nCurrent Critical/High items requiring immediate attention:\n- LR-001: MCP BAA Amendment (Critical Impact)\n- LR-002: State Consent Forms (High Impact)\n- LR-004: OCR Timeline Risk (Critical Impact)"
+          },
+          {
+            "id": "sec_5",
+            "heading": "Action Items",
+            "body": "1. [URGENT] Schedule call with MCP legal team to finalize BAA Amendment - Due: Jan 17\n2. [URGENT] Obtain state counsel sign-off for TX and NY consent forms - Due: Jan 20\n3. [HIGH] Review Engineering API documentation progress - Due: Jan 21\n4. [HIGH] Complete vendor security assessment questionnaires - Due: Jan 24\n5. [MEDIUM] Draft incident response SLA template for critical vendors - Due: Jan 27\n6. [MEDIUM] Prepare OCR pre-certification documentation package - Due: Feb 1"
+          }
+        ],
+        "created_at": "2026-05-23T01:54:47",
+        "modified_at": "2026-05-23T01:54:47"
+      },
+      "doc_000002": {
+        "id": "doc_000002",
+        "title": "Documentation Compliance Checklist - Legal Review Gate",
+        "folder": "/projects/meridian-platform/legal",
+        "sections": [
+          {
+            "id": "sec_1",
+            "heading": "Purpose",
+            "body": "This checklist defines all documentation requirements that must be satisfied before the Meridian Healthcare Platform can pass the Legal Review Gate scheduled for January 30, 2025. Each item must be marked as COMPLETE with supporting evidence attached before sign-off."
+          },
+          {
+            "id": "sec_2",
+            "heading": "HIPAA Compliance Documentation",
+            "body": "☐ H-1: Business Associate Agreements executed for all PHI-handling vendors\n   Status: IN PROGRESS - MCP amendment pending\n   Evidence: BAA register at /contracts/baa_register/\n\n☐ H-2: Notice of Privacy Practices finalized and posted\n   Status: COMPLETE\n   Evidence: /legal/privacy/NoPP_v2.pdf\n\n☐ H-3: Patient authorization forms compliant with 45 CFR 164.508\n   Status: IN PROGRESS - State variations incomplete\n   Evidence: /legal/consent/forms/\n\n☐ H-4: HIPAA training documentation for all workforce members\n   Status: COMPLETE\n   Evidence: Training records in HR system\n\n☐ H-5: Security Risk Assessment completed within 12 months\n   Status: COMPLETE\n   Evidence: /security/risk_assessment/SRA_2024.pdf\n\n☐ H-6: Breach notification policy and procedures documented\n   Status: COMPLETE\n   Evidence: /legal/policies/Breach_Notification_Policy.pdf"
+          },
+          {
+            "id": "sec_3",
+            "heading": "State Regulatory Compliance",
+            "body": "☐ S-1: California CCPA/CPRA compliance documentation\n   Status: NEEDS REVIEW\n   Evidence: /legal/state/CA_compliance/\n\n☐ S-2: California Consumer Privacy Notice\n   Status: COMPLETE\n   Evidence: /legal/privacy/CA_Privacy_Notice.pdf\n\n☐ S-3: Texas consent forms (all required categories)\n   Status: INCOMPLETE\n   Evidence: Pending\n\n☐ S-4: New York Mental Hygiene Law compliance\n   Status: DRAFT\n   Evidence: /legal/state/NY_mental_health/\n\n☐ S-5: Florida healthcare consent requirements\n   Status: NOT STARTED\n   Evidence: Pending\n\n☐ S-6: State-specific data breach notification procedures\n   Status: IN PROGRESS\n   Evidence: /legal/policies/state_breach_matrix/"
+          },
+          {
+            "id": "sec_4",
+            "heading": "Contract Documentation",
+            "body": "☐ C-1: All customer contracts reviewed for liability caps\n   Status: COMPLETE\n   Evidence: Contract register updated\n\n☐ C-2: Insurance certificates on file for all vendors\n   Status: IN PROGRESS - 2 vendors pending\n   Evidence: /contracts/vendor_insurance/\n\n☐ C-3: SLA documentation complete for all service providers\n   Status: INCOMPLETE\n   Evidence: Pending\n\n☐ C-4: Subcontractor agreements with flow-down provisions\n   Status: IN PROGRESS\n   Evidence: /contracts/subcontractors/\n\n☐ C-5: Intellectual property assignment agreements\n   Status: COMPLETE\n   Evidence: /legal/ip/assignments/"
+          },
+          {
+            "id": "sec_5",
+            "heading": "Technical Documentation (Legal Review)",
+            "body": "☐ T-1: API documentation for all PHI-handling endpoints\n   Status: IN PROGRESS - 67% complete\n   Evidence: /engineering/docs/api/\n\n☐ T-2: Authentication and authorization flow documentation\n   Status: IN PROGRESS\n   Evidence: /engineering/docs/security/\n\n☐ T-3: Audit trail specifications for compliance reporting\n   Status: INCOMPLETE\n   Evidence: Pending\n\n☐ T-4: Data retention and deletion procedures\n   Status: COMPLETE\n   Evidence: /legal/policies/Data_Retention_Policy.pdf\n\n☐ T-5: Encryption documentation (at rest and in transit)\n   Status: COMPLETE\n   Evidence: /security/encryption_specs/"
+          },
+          {
+            "id": "sec_6",
+            "heading": "Sign-Off Requirements",
+            "body": "Legal Review Gate approval requires:\n\n1. All items marked COMPLETE or ACCEPTED RISK with mitigation plan\n2. No CRITICAL items in INCOMPLETE status\n3. Maximum 2 HIGH items in INCOMPLETE status with remediation timeline\n4. Signed approval from:\n   - Senior Legal Counsel: ________________\n   - Chief Technology Officer: ________________\n   - Healthcare Compliance Officer: ________________\n   - VP of Product: ________________\n\nReview Date: January 30, 2025\nLocation: Conference Room A / Zoom\nMaterials Due: January 28, 2025"
+          }
+        ],
+        "created_at": "2026-05-23T01:54:47",
+        "modified_at": "2026-05-23T01:54:47"
+      },
+      "doc_000003": {
+        "id": "doc_000003",
+        "title": "State Consent Form Requirements - Compliance Summary",
+        "folder": "/projects/meridian-platform/legal/compliance",
+        "sections": [
+          {
+            "id": "sec_1",
+            "heading": "Executive Summary",
+            "body": "This memo summarizes key state-specific consent form requirements for the Meridian Healthcare Platform, based on the Consent Form State Matrix analysis."
+          },
+          {
+            "id": "sec_2",
+            "heading": "High-Priority States",
+            "body": "California (CCPA/CMIA), Texas (THIPA), New York (SHIELD Act), and Florida require enhanced consent language and specific data handling disclosures."
+          },
+          {
+            "id": "sec_3",
+            "heading": "Action Items for Product Team",
+            "body": "1. Implement state-detection logic for consent form display\n2. Add configurable consent text fields by jurisdiction\n3. Ensure audit trail captures consent version presented to patient"
+          }
+        ],
+        "created_at": "2026-05-23T01:55:26",
+        "modified_at": "2026-05-23T01:55:26"
+      },
+      "doc_000004": {
+        "id": "doc_000004",
+        "title": "BAA Amendment Negotiation Strategy - Prep Notes",
+        "folder": "/projects/meridian-platform/legal",
+        "sections": [
+          {
+            "id": "sec_1",
+            "heading": "Key Issues Identified",
+            "body": "1. Data breach notification timeline (current: 72 hours, recommend: 48 hours)\n2. Subcontractor flow-down provisions - missing HIPAA-specific language\n3. Audit rights - need clarification on frequency and scope\n4. Termination for cause provisions - ambiguous cure period"
+          },
+          {
+            "id": "sec_2",
+            "heading": "Negotiation Priorities",
+            "body": "HIGH: Data breach notification, Subcontractor provisions\nMEDIUM: Audit rights, Termination provisions\nDEFER: Indemnification caps (discuss with Elena first)"
+          },
+          {
+            "id": "sec_3",
+            "heading": "Questions for Elena Rodriguez",
+            "body": "- State-specific consent requirements impact on BAA?\n- Recent OCR guidance on subcontractor liability?\n- Recommended position on breach notification timeline?"
+          },
+          {
+            "id": "sec_4",
+            "heading": "Steering Committee Talking Points - 2025-01-16",
+            "body": "Key discussion points for tomorrow's Steering Committee:\n\n1. BAA Amendment Status: Negotiation call scheduled for 2025-01-17 with Meridian Health Partners. Critical outstanding items include breach notification timeline (currently 48 hrs vs. our standard 72 hrs) and indemnification caps.\n\n2. Consent Form State Matrix: 6 states require additional disclosures; Product team to confirm implementation timeline by 2025-01-22.\n\n3. Documentation Gaps: Risk register updated with 3 new medium-risk items; mitigation plans in progress.\n\n4. Legal Review Gate: Target date 2025-01-30 remains achievable pending resolution of BAA Amendment terms."
+          }
+        ],
+        "created_at": "2026-05-23T02:05:38",
+        "modified_at": "2026-05-23T02:18:05"
+      }
+    }
+  },
+  "sheets": {
+    "next_id": 2,
+    "sheets": {
+      "sht_000001": {
+        "id": "sht_000001",
+        "title": "Meridian Platform - Documentation Status Tracker",
+        "folder": "/projects/meridian-platform/legal",
+        "cells": {
+          "A1": "Document ID",
+          "B1": "Document Title",
+          "C1": "Category",
+          "D1": "Owner",
+          "E1": "Status",
+          "F1": "Last Updated",
+          "G1": "Review Due",
+          "H1": "Risk Level",
+          "I1": "Notes",
+          "A2": "DOC-001",
+          "B2": "HIPAA Business Associate Agreement - MCP",
+          "C2": "Contract",
+          "D2": "Legal Counsel",
+          "E2": "AMENDMENT DRAFTED",
+          "F2": "2025-01-13",
+          "G2": "2025-01-20",
+          "H2": "Critical",
+          "I2": "Pending MCP legal review; call scheduled Jan 17",
+          "A3": "DOC-002",
+          "B3": "Texas Patient Consent Form",
+          "C3": "Consent",
+          "D3": "Legal Counsel",
+          "E3": "NEEDS REVIEW",
+          "F3": "2025-01-10",
+          "G3": "2025-01-22",
+          "H3": "High",
+          "I3": "Spanish translation required; external counsel reviewing",
+          "A4": "DOC-003",
+          "C4": "Consent",
+          "D4": "Legal Counsel",
+          "E4": "INCOMPLETE",
+          "F4": "2025-01-08",
+          "G4": "2025-01-22",
+          "H4": "High",
+          "I4": "Minor consent provisions not finalized; need state counsel",
+          "A5": "DOC-004",
+          "B5": "New York Patient Consent Form",
+          "C5": "Consent",
+          "D5": "Legal Counsel",
+          "E5": "DRAFT",
+          "F5": "2025-01-12",
+          "G5": "2025-01-22",
+          "H5": "High",
+          "I5": "Mental health provisions under review",
+          "A6": "DOC-005",
+          "B6": "Florida Patient Consent Form",
+          "C6": "Consent",
+          "D6": "Legal Counsel",
+          "E6": "NOT STARTED",
+          "F6": "",
+          "G6": "2025-01-22",
+          "H6": "High",
+          "I6": "URGENT - Must begin immediately",
+          "A7": "DOC-006",
+          "B7": "API Documentation - PHI Endpoints",
+          "C7": "Technical",
+          "D7": "Engineering",
+          "E7": "IN PROGRESS",
+          "F7": "2025-01-14",
+          "G7": "2025-01-24",
+          "H7": "High",
+          "I7": "67% complete; priority endpoints prioritized",
+          "A8": "DOC-007",
+          "B8": "Vendor Security Assessment - CloudHealth",
+          "C8": "Vendor",
+          "D8": "Procurement",
+          "E8": "IN PROGRESS",
+          "F8": "2025-01-11",
+          "G8": "2025-01-27",
+          "H8": "Medium",
+          "I8": "Questionnaire sent; awaiting response",
+          "A9": "DOC-009",
+          "B9": "Audit Trail Specification",
+          "C9": "Technical",
+          "D9": "Engineering",
+          "E9": "INCOMPLETE",
+          "F9": "",
+          "G9": "2025-01-24",
+          "H9": "High",
+          "I9": "Requirements gathering in progress",
+          "A10": "DOC-010",
+          "B10": "Incident Response SLA Template",
+          "C10": "Contract",
+          "D10": "Legal Counsel",
+          "E10": "NOT STARTED",
+          "F10": "",
+          "G10": "2025-01-27",
+          "H10": "Medium",
+          "I10": "Template to be adapted from AWS agreement",
+          "A16": "2025-01-15",
+          "B16": "BAA Amendment Review",
+          "C16": "In Progress",
+          "D16": "Legal",
+          "E16": "Pending external counsel feedback",
+          "A17": "2025-01-15",
+          "B17": "BAA Amendment Strategy Doc",
+          "C17": "Completed",
+          "D17": "Legal",
+          "E17": "Prep notes for negotiation call",
+          "F17": "High",
+          "A12": "2025-01-15",
+          "B12": "Steering Committee Prep",
+          "C12": "In Progress",
+          "D12": "Legal Counsel",
+          "E12": "2025-01-16",
+          "F12": "Medium",
+          "A18": "2025-01-15",
+          "B18": "BAA Amendment Negotiation Strategy",
+          "C18": "Legal/Contracts",
+          "D18": "In Progress",
+          "E18": "Updated negotiation priorities after Amanda prep call; external counsel consulted",
+          "F18": "Medium",
+          "G18": "2025-01-17",
+          "H18": "self"
+        },
+        "created_at": "2026-05-23T01:54:47",
+        "modified_at": "2026-05-23T02:28:50"
+      }
+    }
+  }
+}

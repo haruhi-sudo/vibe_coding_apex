@@ -1,0 +1,14 @@
+{"persona_id": "0ddf986c-6451-4190-969e-636b98f81f69", "task_id": "0ddf986c-6451-4190-969e-636b98f81f69-d1-t2", "repeat_idx": 0, "info": {"ok": true, "step_count": 6, "terminated_reason": "answer"}}
+{"persona_id": "241b8110-bc2a-49fd-b865-bf7f26def609", "task_id": "241b8110-bc2a-49fd-b865-bf7f26def609-d3-t3", "repeat_idx": 0, "info": {"ok": true, "step_count": 6, "terminated_reason": "answer"}}
+{"persona_id": "54e0e03b-b04b-4f99-bb3a-bc80497577d2", "task_id": "54e0e03b-b04b-4f99-bb3a-bc80497577d2-d1-t1", "repeat_idx": 0, "info": {"ok": true, "step_count": 4, "terminated_reason": "answer"}}
+{"persona_id": "0ddf986c-6451-4190-969e-636b98f81f69", "task_id": "0ddf986c-6451-4190-969e-636b98f81f69-d3-t1", "repeat_idx": 0, "info": {"ok": true, "step_count": 8, "terminated_reason": "answer"}}
+{"persona_id": "0ddf986c-6451-4190-969e-636b98f81f69", "task_id": "0ddf986c-6451-4190-969e-636b98f81f69-d1-t1", "repeat_idx": 0, "info": {"ok": true, "step_count": 4, "terminated_reason": "answer"}}
+{"persona_id": "65b04124-b789-4f72-b86a-eca897003652", "task_id": "65b04124-b789-4f72-b86a-eca897003652-d2-t1", "repeat_idx": 0, "info": {"ok": true, "step_count": 6, "terminated_reason": "answer"}}
+{"persona_id": "65b04124-b789-4f72-b86a-eca897003652", "task_id": "65b04124-b789-4f72-b86a-eca897003652-d2-t2", "repeat_idx": 0, "info": {"ok": true, "step_count": 6, "terminated_reason": "answer"}}
+{"persona_id": "54e0e03b-b04b-4f99-bb3a-bc80497577d2", "task_id": "54e0e03b-b04b-4f99-bb3a-bc80497577d2-d2-t1", "repeat_idx": 0, "info": {"ok": true, "step_count": 4, "terminated_reason": "answer"}}
+{"persona_id": "54e0e03b-b04b-4f99-bb3a-bc80497577d2", "task_id": "54e0e03b-b04b-4f99-bb3a-bc80497577d2-d2-t3", "repeat_idx": 0, "info": {"ok": true, "step_count": 5, "terminated_reason": "answer"}}
+{"persona_id": "0ddf986c-6451-4190-969e-636b98f81f69", "task_id": "0ddf986c-6451-4190-969e-636b98f81f69-d2-t1", "repeat_idx": 0, "info": {"ok": true, "step_count": 6, "terminated_reason": "answer"}}
+{"persona_id": "65b04124-b789-4f72-b86a-eca897003652", "task_id": "65b04124-b789-4f72-b86a-eca897003652-d2-t3", "repeat_idx": 0, "info": {"ok": true, "step_count": 7, "terminated_reason": "answer"}}
+{"persona_id": "65b04124-b789-4f72-b86a-eca897003652", "task_id": "65b04124-b789-4f72-b86a-eca897003652-d3-t2", "repeat_idx": 0, "info": {"ok": true, "step_count": 5, "terminated_reason": "answer"}}
+{"persona_id": "65b04124-b789-4f72-b86a-eca897003652", "task_id": "65b04124-b789-4f72-b86a-eca897003652-d3-t1", "repeat_idx": 0, "info": {"ok": true, "step_count": 20, "terminated_reason": "answer"}}
+{"persona_id": "65b04124-b789-4f72-b86a-eca897003652", "task_id": "65b04124-b789-4f72-b86a-eca897003652-d3-t3", "repeat_idx": 0, "info": {"ok": true, "step_count": 22, "terminated_reason": "answer"}}
